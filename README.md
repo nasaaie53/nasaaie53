@@ -40,7 +40,7 @@
   <img src="https://img.shields.io/badge/Teamwork-0A66C2?style=for-the-badge" alt="Teamwork">
   <img src="https://img.shields.io/badge/Communication-6C63FF?style=for-the-badge" alt="Communication">
 </p>
-- Programming : C++<br>
+- Programming : C++ & Python<br>
 - Fundamental : Problem Solving<br>
 - Soft skills : Teamwork, communication, time management<br>
 - Spoken Languages : English,Malay
