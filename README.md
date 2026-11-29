@@ -1,3 +1,21 @@
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&amp;size=28&amp;duration=3500&amp;pause=900&amp;color=8B9CFB&amp;center=true&amp;vCenter=true&amp;width=850&amp;height=65&amp;lines=Hi%2C+I'm+Nasaaie+%F0%9F%91%8B;Computer+Science+Student+%40+UTM;Aspiring+Data+Engineer;Learning+%7C+Building+%7C+Growing" alt="Typing animation: Hi, I'm Nasaaie; Computer Science Student at UTM; Aspiring Data Engineer; Learning, Building, Growing">
+</p><p align="center">
+  <strong>Computer Science (Data Engineering) Student at Universiti Teknologi Malaysia</strong><br>
+  Exploring programming, data, and technology one project at a time.
+</p><p align="center">
+  <a href="https://www.linkedin.com/in/nasaaie-noris-028bb1389">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+  </a>
+  <a href="https://nasaaie53.github.io">
+    <img src="https://img.shields.io/badge/Portfolio-Visit-6C63FF?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio">
+  </a>
+  <a href="https://github.com/nasaaie53">
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+  </a>
+</p>
+
+
 ## Hi there 👋
 
 - 🔭 I am first year student of Computer Science in **Data Engineering** at Universiti Teknologi Malaysia <br>
