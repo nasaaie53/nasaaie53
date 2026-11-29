@@ -110,6 +110,16 @@
 💼 Github     : [nasaaie53](https://github.com/nasaaie53)<br>
 💻 Website     : [E-Portfolio](https://nasaaie53.github.io/)<br>
 
+<!-- GitHub Contribution Activity Graph -->
+<p align="center">
+  <a href="https://github.com/nasaaie53">
+    <img
+      src="https://github-readme-activity-graph.vercel.app/graph?username=nasaaie53&theme=react-dark&hide_border=true&area=true&custom_title=GitHub%20Contribution%20Graph"
+      alt="Nasaaie's GitHub Contribution Graph"
+      width="100%"
+    />
+  </a>
+</p>
 
 
 
