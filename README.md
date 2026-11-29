@@ -15,14 +15,6 @@
   </a>
 </p>
 
-
-## Hi there 👋
-
-- 🔭 I am first year student of Computer Science in **Data Engineering** at Universiti Teknologi Malaysia <br>
-- 🔭 I am building a strong foundation in programming and computer science concept <br>
-- 🌱 Always eager to improve and explore new technologies.,<br>
-
-
 ## 🛠️ Skills & Learning
 - Programming : C++<br>
 - Fundamental : Problem Solving<br>
