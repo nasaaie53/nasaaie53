@@ -16,9 +16,29 @@
 </p>
 
 ## 🛠️ Skills & Learning
-<p>
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++">
+<p align="center">
+  <a href="https://isocpp.org/" target="_blank">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" width="110" height="110" alt="C++ logo">
+  </a>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://www.python.org/" target="_blank">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="110" height="110" alt="Python logo">
+  </a>
+</p><table align="center">
+  <tr>
+    <td align="center" width="220">
+      <strong>C++</strong><br>
+      <sub>Programming & Problem Solving</sub>
+    </td>
+    <td align="center" width="220">
+      <strong>Python</strong><br>
+      <sub>Python Programming</sub>
+    </td>
+  </tr>
+</table><p align="center">
   <img src="https://img.shields.io/badge/Problem_Solving-6C63FF?style=for-the-badge" alt="Problem Solving">
+  <img src="https://img.shields.io/badge/Teamwork-0A66C2?style=for-the-badge" alt="Teamwork">
+  <img src="https://img.shields.io/badge/Communication-6C63FF?style=for-the-badge" alt="Communication">
 </p>
 - Programming : C++<br>
 - Fundamental : Problem Solving<br>
