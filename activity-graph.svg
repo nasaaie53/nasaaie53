@@ -1,488 +1,114 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="100%">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 430" width="1600" height="430">
 <rect width="100%" height="100%" fill="#0d1117"/>
-<text x="55" y="23" fill="#ffffff" font-size="16" font-family="Arial" font-weight="bold">My GitHub Contribution Graph</text>
-<line x1="60" y1="265.00" x2="1165" y2="265.00" stroke="#30363d" stroke-dasharray="4 5"/>
-<text x="48" y="269.00" fill="#8b949e" font-size="11" text-anchor="end" font-family="Arial">0</text>
-<line x1="60" y1="209.77" x2="1165" y2="209.77" stroke="#30363d" stroke-dasharray="4 5"/>
-<text x="48" y="213.77" fill="#8b949e" font-size="11" text-anchor="end" font-family="Arial">27</text>
-<line x1="60" y1="154.55" x2="1165" y2="154.55" stroke="#30363d" stroke-dasharray="4 5"/>
-<text x="48" y="158.55" fill="#8b949e" font-size="11" text-anchor="end" font-family="Arial">54</text>
-<line x1="60" y1="99.32" x2="1165" y2="99.32" stroke="#30363d" stroke-dasharray="4 5"/>
-<text x="48" y="103.32" fill="#8b949e" font-size="11" text-anchor="end" font-family="Arial">81</text>
-<line x1="60" y1="44.09" x2="1165" y2="44.09" stroke="#30363d" stroke-dasharray="4 5"/>
-<text x="48" y="48.09" fill="#8b949e" font-size="11" text-anchor="end" font-family="Arial">108</text>
-<polygon points="60,265 60.00,265.00 63.04,265.00 66.07,265.00 69.11,265.00 72.14,265.00 75.18,265.00 78.21,265.00 81.25,265.00 84.29,265.00 87.32,265.00 90.36,256.82 93.39,258.86 96.43,265.00 99.46,195.45 102.50,170.91 105.54,207.73 108.57,262.95 111.61,254.77 114.64,242.50 117.68,238.41 120.71,250.68 123.75,209.77 126.79,189.32 129.82,265.00 132.86,265.00 135.89,265.00 138.93,262.95 141.96,265.00 145.00,256.82 148.04,265.00 151.07,265.00 154.11,265.00 157.14,265.00 160.18,265.00 163.21,265.00 166.25,265.00 169.29,265.00 172.32,265.00 175.36,242.50 178.39,265.00 181.43,265.00 184.46,265.00 187.50,265.00 190.54,265.00 193.57,256.82 196.61,215.91 199.64,265.00 202.68,265.00 205.71,265.00 208.75,265.00 211.79,238.41 214.82,265.00 217.86,265.00 220.89,265.00 223.93,265.00 226.96,265.00 230.00,265.00 233.04,265.00 236.07,265.00 239.11,265.00 242.14,265.00 245.18,265.00 248.21,265.00 251.25,265.00 254.29,265.00 257.32,244.55 260.36,265.00 263.39,265.00 266.43,42.05 269.46,265.00 272.50,265.00 275.54,265.00 278.57,265.00 281.61,265.00 284.64,265.00 287.68,265.00 290.71,265.00 293.75,265.00 296.79,265.00 299.82,265.00 302.86,265.00 305.89,265.00 308.93,265.00 311.96,265.00 315.00,265.00 318.04,265.00 321.07,265.00 324.11,265.00 327.14,265.00 330.18,265.00 333.21,265.00 336.25,265.00 339.29,265.00 342.32,265.00 345.36,265.00 348.39,265.00 351.43,265.00 354.46,265.00 357.50,265.00 360.54,265.00 363.57,265.00 366.61,265.00 369.64,265.00 372.68,265.00 375.71,265.00 378.75,265.00 381.79,265.00 384.82,265.00 387.86,265.00 390.89,265.00 393.93,265.00 396.96,265.00 400.00,265.00 403.04,265.00 406.07,265.00 409.11,265.00 412.14,265.00 415.18,265.00 418.21,265.00 421.25,246.59 424.29,217.95 427.32,265.00 430.36,265.00 433.39,265.00 436.43,265.00 439.46,265.00 442.50,265.00 445.54,265.00 448.57,265.00 451.61,265.00 454.64,265.00 457.68,265.00 460.71,265.00 463.75,265.00 466.79,265.00 469.82,265.00 472.86,265.00 475.89,265.00 478.93,265.00 481.96,265.00 485.00,265.00 488.04,265.00 491.07,265.00 494.11,265.00 497.14,265.00 500.18,265.00 503.21,265.00 506.25,265.00 509.29,265.00 512.32,265.00 515.36,265.00 518.39,265.00 521.43,265.00 524.46,265.00 527.50,265.00 530.54,265.00 533.57,265.00 536.61,265.00 539.64,265.00 542.68,236.36 545.71,262.95 548.75,262.95 551.79,265.00 554.82,265.00 557.86,265.00 560.89,265.00 563.93,265.00 566.96,265.00 570.00,265.00 573.04,265.00 576.07,265.00 579.11,265.00 582.14,250.68 585.18,265.00 588.21,265.00 591.25,256.82 594.29,258.86 597.32,265.00 600.36,265.00 603.39,265.00 606.43,265.00 609.46,265.00 612.50,265.00 615.54,246.59 618.57,265.00 621.61,265.00 624.64,265.00 627.68,265.00 630.71,265.00 633.75,244.55 636.79,265.00 639.82,265.00 642.86,265.00 645.89,265.00 648.93,265.00 651.96,265.00 655.00,265.00 658.04,265.00 661.07,265.00 664.11,265.00 667.14,265.00 670.18,265.00 673.21,265.00 676.25,265.00 679.29,265.00 682.32,265.00 685.36,265.00 688.39,265.00 691.43,265.00 694.46,265.00 697.50,265.00 700.54,265.00 703.57,265.00 706.61,265.00 709.64,265.00 712.68,265.00 715.71,265.00 718.75,265.00 721.79,265.00 724.82,265.00 727.86,265.00 730.89,265.00 733.93,265.00 736.96,265.00 740.00,265.00 743.04,265.00 746.07,265.00 749.11,265.00 752.14,265.00 755.18,265.00 758.21,265.00 761.25,265.00 764.29,265.00 767.32,265.00 770.36,265.00 773.39,265.00 776.43,154.55 779.46,211.82 782.50,265.00 785.54,265.00 788.57,265.00 791.61,215.91 794.64,250.68 797.68,260.91 800.71,250.68 803.75,265.00 806.79,256.82 809.82,242.50 812.86,252.73 815.89,248.64 818.93,265.00 821.96,265.00 825.00,226.14 828.04,234.32 831.07,248.64 834.11,232.27 837.14,252.73 840.18,265.00 843.21,234.32 846.25,256.82 849.29,256.82 852.32,265.00 855.36,265.00 858.39,265.00 861.43,265.00 864.46,265.00 867.50,265.00 870.54,265.00 873.57,265.00 876.61,265.00 879.64,265.00 882.68,265.00 885.71,265.00 888.75,265.00 891.79,260.91 894.82,265.00 897.86,265.00 900.89,265.00 903.93,265.00 906.96,265.00 910.00,254.77 913.04,265.00 916.07,265.00 919.11,265.00 922.14,252.73 925.18,265.00 928.21,265.00 931.25,265.00 934.29,265.00 937.32,265.00 940.36,265.00 943.39,265.00 946.43,265.00 949.46,265.00 952.50,265.00 955.54,265.00 958.57,265.00 961.61,265.00 964.64,265.00 967.68,265.00 970.71,265.00 973.75,265.00 976.79,265.00 979.82,265.00 982.86,265.00 985.89,265.00 988.93,265.00 991.96,265.00 995.00,265.00 998.04,265.00 1001.07,213.86 1004.11,256.82 1007.14,265.00 1010.18,217.95 1013.21,244.55 1016.25,254.77 1019.29,260.91 1022.32,256.82 1025.36,262.95 1028.39,236.36 1031.43,222.05 1034.46,236.36 1037.50,260.91 1040.54,260.91 1043.57,250.68 1046.61,258.86 1049.64,250.68 1052.68,260.91 1055.71,258.86 1058.75,262.95 1061.79,252.73 1064.82,258.86 1067.86,265.00 1070.89,262.95 1073.93,260.91 1076.96,260.91 1080.00,260.91 1083.04,250.68 1086.07,265.00 1089.11,262.95 1092.14,256.82 1095.18,262.95 1098.21,244.55 1101.25,265.00 1104.29,262.95 1107.32,246.59 1110.36,256.82 1113.39,260.91 1116.43,265.00 1119.46,242.50 1122.50,262.95 1125.54,166.82 1128.57,244.55 1131.61,260.91 1134.64,262.95 1137.68,240.45 1140.71,246.59 1143.75,262.95 1146.79,248.64 1149.82,242.50 1152.86,256.82 1155.89,258.86 1158.93,185.23 1161.96,260.91 1165.00,250.68 1165,265" fill="#22d3ee" opacity="0.12"/>
-<polyline points="60.00,265.00 63.04,265.00 66.07,265.00 69.11,265.00 72.14,265.00 75.18,265.00 78.21,265.00 81.25,265.00 84.29,265.00 87.32,265.00 90.36,256.82 93.39,258.86 96.43,265.00 99.46,195.45 102.50,170.91 105.54,207.73 108.57,262.95 111.61,254.77 114.64,242.50 117.68,238.41 120.71,250.68 123.75,209.77 126.79,189.32 129.82,265.00 132.86,265.00 135.89,265.00 138.93,262.95 141.96,265.00 145.00,256.82 148.04,265.00 151.07,265.00 154.11,265.00 157.14,265.00 160.18,265.00 163.21,265.00 166.25,265.00 169.29,265.00 172.32,265.00 175.36,242.50 178.39,265.00 181.43,265.00 184.46,265.00 187.50,265.00 190.54,265.00 193.57,256.82 196.61,215.91 199.64,265.00 202.68,265.00 205.71,265.00 208.75,265.00 211.79,238.41 214.82,265.00 217.86,265.00 220.89,265.00 223.93,265.00 226.96,265.00 230.00,265.00 233.04,265.00 236.07,265.00 239.11,265.00 242.14,265.00 245.18,265.00 248.21,265.00 251.25,265.00 254.29,265.00 257.32,244.55 260.36,265.00 263.39,265.00 266.43,42.05 269.46,265.00 272.50,265.00 275.54,265.00 278.57,265.00 281.61,265.00 284.64,265.00 287.68,265.00 290.71,265.00 293.75,265.00 296.79,265.00 299.82,265.00 302.86,265.00 305.89,265.00 308.93,265.00 311.96,265.00 315.00,265.00 318.04,265.00 321.07,265.00 324.11,265.00 327.14,265.00 330.18,265.00 333.21,265.00 336.25,265.00 339.29,265.00 342.32,265.00 345.36,265.00 348.39,265.00 351.43,265.00 354.46,265.00 357.50,265.00 360.54,265.00 363.57,265.00 366.61,265.00 369.64,265.00 372.68,265.00 375.71,265.00 378.75,265.00 381.79,265.00 384.82,265.00 387.86,265.00 390.89,265.00 393.93,265.00 396.96,265.00 400.00,265.00 403.04,265.00 406.07,265.00 409.11,265.00 412.14,265.00 415.18,265.00 418.21,265.00 421.25,246.59 424.29,217.95 427.32,265.00 430.36,265.00 433.39,265.00 436.43,265.00 439.46,265.00 442.50,265.00 445.54,265.00 448.57,265.00 451.61,265.00 454.64,265.00 457.68,265.00 460.71,265.00 463.75,265.00 466.79,265.00 469.82,265.00 472.86,265.00 475.89,265.00 478.93,265.00 481.96,265.00 485.00,265.00 488.04,265.00 491.07,265.00 494.11,265.00 497.14,265.00 500.18,265.00 503.21,265.00 506.25,265.00 509.29,265.00 512.32,265.00 515.36,265.00 518.39,265.00 521.43,265.00 524.46,265.00 527.50,265.00 530.54,265.00 533.57,265.00 536.61,265.00 539.64,265.00 542.68,236.36 545.71,262.95 548.75,262.95 551.79,265.00 554.82,265.00 557.86,265.00 560.89,265.00 563.93,265.00 566.96,265.00 570.00,265.00 573.04,265.00 576.07,265.00 579.11,265.00 582.14,250.68 585.18,265.00 588.21,265.00 591.25,256.82 594.29,258.86 597.32,265.00 600.36,265.00 603.39,265.00 606.43,265.00 609.46,265.00 612.50,265.00 615.54,246.59 618.57,265.00 621.61,265.00 624.64,265.00 627.68,265.00 630.71,265.00 633.75,244.55 636.79,265.00 639.82,265.00 642.86,265.00 645.89,265.00 648.93,265.00 651.96,265.00 655.00,265.00 658.04,265.00 661.07,265.00 664.11,265.00 667.14,265.00 670.18,265.00 673.21,265.00 676.25,265.00 679.29,265.00 682.32,265.00 685.36,265.00 688.39,265.00 691.43,265.00 694.46,265.00 697.50,265.00 700.54,265.00 703.57,265.00 706.61,265.00 709.64,265.00 712.68,265.00 715.71,265.00 718.75,265.00 721.79,265.00 724.82,265.00 727.86,265.00 730.89,265.00 733.93,265.00 736.96,265.00 740.00,265.00 743.04,265.00 746.07,265.00 749.11,265.00 752.14,265.00 755.18,265.00 758.21,265.00 761.25,265.00 764.29,265.00 767.32,265.00 770.36,265.00 773.39,265.00 776.43,154.55 779.46,211.82 782.50,265.00 785.54,265.00 788.57,265.00 791.61,215.91 794.64,250.68 797.68,260.91 800.71,250.68 803.75,265.00 806.79,256.82 809.82,242.50 812.86,252.73 815.89,248.64 818.93,265.00 821.96,265.00 825.00,226.14 828.04,234.32 831.07,248.64 834.11,232.27 837.14,252.73 840.18,265.00 843.21,234.32 846.25,256.82 849.29,256.82 852.32,265.00 855.36,265.00 858.39,265.00 861.43,265.00 864.46,265.00 867.50,265.00 870.54,265.00 873.57,265.00 876.61,265.00 879.64,265.00 882.68,265.00 885.71,265.00 888.75,265.00 891.79,260.91 894.82,265.00 897.86,265.00 900.89,265.00 903.93,265.00 906.96,265.00 910.00,254.77 913.04,265.00 916.07,265.00 919.11,265.00 922.14,252.73 925.18,265.00 928.21,265.00 931.25,265.00 934.29,265.00 937.32,265.00 940.36,265.00 943.39,265.00 946.43,265.00 949.46,265.00 952.50,265.00 955.54,265.00 958.57,265.00 961.61,265.00 964.64,265.00 967.68,265.00 970.71,265.00 973.75,265.00 976.79,265.00 979.82,265.00 982.86,265.00 985.89,265.00 988.93,265.00 991.96,265.00 995.00,265.00 998.04,265.00 1001.07,213.86 1004.11,256.82 1007.14,265.00 1010.18,217.95 1013.21,244.55 1016.25,254.77 1019.29,260.91 1022.32,256.82 1025.36,262.95 1028.39,236.36 1031.43,222.05 1034.46,236.36 1037.50,260.91 1040.54,260.91 1043.57,250.68 1046.61,258.86 1049.64,250.68 1052.68,260.91 1055.71,258.86 1058.75,262.95 1061.79,252.73 1064.82,258.86 1067.86,265.00 1070.89,262.95 1073.93,260.91 1076.96,260.91 1080.00,260.91 1083.04,250.68 1086.07,265.00 1089.11,262.95 1092.14,256.82 1095.18,262.95 1098.21,244.55 1101.25,265.00 1104.29,262.95 1107.32,246.59 1110.36,256.82 1113.39,260.91 1116.43,265.00 1119.46,242.50 1122.50,262.95 1125.54,166.82 1128.57,244.55 1131.61,260.91 1134.64,262.95 1137.68,240.45 1140.71,246.59 1143.75,262.95 1146.79,248.64 1149.82,242.50 1152.86,256.82 1155.89,258.86 1158.93,185.23 1161.96,260.91 1165.00,250.68" fill="none" stroke="#22d3ee" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
-<circle cx="60.00" cy="265.00" r="5" fill="transparent"><title>08 December 2025: 0 contributions</title></circle>
-<circle cx="60.00" cy="265.00" r="2.5" fill="#ffffff"><title>08 December 2025: 0 contributions</title></circle>
-<circle cx="63.04" cy="265.00" r="5" fill="transparent"><title>09 December 2025: 0 contributions</title></circle>
-<circle cx="66.07" cy="265.00" r="5" fill="transparent"><title>10 December 2025: 0 contributions</title></circle>
-<circle cx="69.11" cy="265.00" r="5" fill="transparent"><title>11 December 2025: 0 contributions</title></circle>
-<circle cx="72.14" cy="265.00" r="5" fill="transparent"><title>12 December 2025: 0 contributions</title></circle>
-<circle cx="75.18" cy="265.00" r="5" fill="transparent"><title>13 December 2025: 0 contributions</title></circle>
-<circle cx="78.21" cy="265.00" r="5" fill="transparent"><title>14 December 2025: 0 contributions</title></circle>
-<circle cx="81.25" cy="265.00" r="5" fill="transparent"><title>15 December 2025: 0 contributions</title></circle>
-<circle cx="81.25" cy="265.00" r="2.5" fill="#ffffff"><title>15 December 2025: 0 contributions</title></circle>
-<circle cx="84.29" cy="265.00" r="5" fill="transparent"><title>16 December 2025: 0 contributions</title></circle>
-<circle cx="87.32" cy="265.00" r="5" fill="transparent"><title>17 December 2025: 0 contributions</title></circle>
-<circle cx="90.36" cy="256.82" r="5" fill="transparent"><title>18 December 2025: 4 contributions</title></circle>
-<circle cx="93.39" cy="258.86" r="5" fill="transparent"><title>19 December 2025: 3 contributions</title></circle>
-<circle cx="96.43" cy="265.00" r="5" fill="transparent"><title>20 December 2025: 0 contributions</title></circle>
-<circle cx="99.46" cy="195.45" r="5" fill="transparent"><title>21 December 2025: 34 contributions</title></circle>
-<circle cx="102.50" cy="170.91" r="5" fill="transparent"><title>22 December 2025: 46 contributions</title></circle>
-<circle cx="102.50" cy="170.91" r="2.5" fill="#ffffff"><title>22 December 2025: 46 contributions</title></circle>
-<circle cx="105.54" cy="207.73" r="5" fill="transparent"><title>23 December 2025: 28 contributions</title></circle>
-<circle cx="108.57" cy="262.95" r="5" fill="transparent"><title>24 December 2025: 1 contributions</title></circle>
-<circle cx="111.61" cy="254.77" r="5" fill="transparent"><title>25 December 2025: 5 contributions</title></circle>
-<circle cx="114.64" cy="242.50" r="5" fill="transparent"><title>26 December 2025: 11 contributions</title></circle>
-<circle cx="117.68" cy="238.41" r="5" fill="transparent"><title>27 December 2025: 13 contributions</title></circle>
-<circle cx="120.71" cy="250.68" r="5" fill="transparent"><title>28 December 2025: 7 contributions</title></circle>
-<circle cx="123.75" cy="209.77" r="5" fill="transparent"><title>29 December 2025: 27 contributions</title></circle>
-<circle cx="123.75" cy="209.77" r="2.5" fill="#ffffff"><title>29 December 2025: 27 contributions</title></circle>
-<circle cx="126.79" cy="189.32" r="5" fill="transparent"><title>30 December 2025: 37 contributions</title></circle>
-<circle cx="129.82" cy="265.00" r="5" fill="transparent"><title>31 December 2025: 0 contributions</title></circle>
-<circle cx="132.86" cy="265.00" r="5" fill="transparent"><title>01 January 2026: 0 contributions</title></circle>
-<circle cx="135.89" cy="265.00" r="5" fill="transparent"><title>02 January 2026: 0 contributions</title></circle>
-<circle cx="138.93" cy="262.95" r="5" fill="transparent"><title>03 January 2026: 1 contributions</title></circle>
-<circle cx="141.96" cy="265.00" r="5" fill="transparent"><title>04 January 2026: 0 contributions</title></circle>
-<circle cx="145.00" cy="256.82" r="5" fill="transparent"><title>05 January 2026: 4 contributions</title></circle>
-<circle cx="145.00" cy="256.82" r="2.5" fill="#ffffff"><title>05 January 2026: 4 contributions</title></circle>
-<circle cx="148.04" cy="265.00" r="5" fill="transparent"><title>06 January 2026: 0 contributions</title></circle>
-<circle cx="151.07" cy="265.00" r="5" fill="transparent"><title>07 January 2026: 0 contributions</title></circle>
-<circle cx="154.11" cy="265.00" r="5" fill="transparent"><title>08 January 2026: 0 contributions</title></circle>
-<circle cx="157.14" cy="265.00" r="5" fill="transparent"><title>09 January 2026: 0 contributions</title></circle>
-<circle cx="160.18" cy="265.00" r="5" fill="transparent"><title>10 January 2026: 0 contributions</title></circle>
-<circle cx="163.21" cy="265.00" r="5" fill="transparent"><title>11 January 2026: 0 contributions</title></circle>
-<circle cx="166.25" cy="265.00" r="5" fill="transparent"><title>12 January 2026: 0 contributions</title></circle>
-<circle cx="166.25" cy="265.00" r="2.5" fill="#ffffff"><title>12 January 2026: 0 contributions</title></circle>
-<circle cx="169.29" cy="265.00" r="5" fill="transparent"><title>13 January 2026: 0 contributions</title></circle>
-<circle cx="172.32" cy="265.00" r="5" fill="transparent"><title>14 January 2026: 0 contributions</title></circle>
-<circle cx="175.36" cy="242.50" r="5" fill="transparent"><title>15 January 2026: 11 contributions</title></circle>
-<circle cx="178.39" cy="265.00" r="5" fill="transparent"><title>16 January 2026: 0 contributions</title></circle>
-<circle cx="181.43" cy="265.00" r="5" fill="transparent"><title>17 January 2026: 0 contributions</title></circle>
-<circle cx="184.46" cy="265.00" r="5" fill="transparent"><title>18 January 2026: 0 contributions</title></circle>
-<circle cx="187.50" cy="265.00" r="5" fill="transparent"><title>19 January 2026: 0 contributions</title></circle>
-<circle cx="187.50" cy="265.00" r="2.5" fill="#ffffff"><title>19 January 2026: 0 contributions</title></circle>
-<circle cx="190.54" cy="265.00" r="5" fill="transparent"><title>20 January 2026: 0 contributions</title></circle>
-<circle cx="193.57" cy="256.82" r="5" fill="transparent"><title>21 January 2026: 4 contributions</title></circle>
-<circle cx="196.61" cy="215.91" r="5" fill="transparent"><title>22 January 2026: 24 contributions</title></circle>
-<circle cx="199.64" cy="265.00" r="5" fill="transparent"><title>23 January 2026: 0 contributions</title></circle>
-<circle cx="202.68" cy="265.00" r="5" fill="transparent"><title>24 January 2026: 0 contributions</title></circle>
-<circle cx="205.71" cy="265.00" r="5" fill="transparent"><title>25 January 2026: 0 contributions</title></circle>
-<circle cx="208.75" cy="265.00" r="5" fill="transparent"><title>26 January 2026: 0 contributions</title></circle>
-<circle cx="208.75" cy="265.00" r="2.5" fill="#ffffff"><title>26 January 2026: 0 contributions</title></circle>
-<circle cx="211.79" cy="238.41" r="5" fill="transparent"><title>27 January 2026: 13 contributions</title></circle>
-<circle cx="214.82" cy="265.00" r="5" fill="transparent"><title>28 January 2026: 0 contributions</title></circle>
-<circle cx="217.86" cy="265.00" r="5" fill="transparent"><title>29 January 2026: 0 contributions</title></circle>
-<circle cx="220.89" cy="265.00" r="5" fill="transparent"><title>30 January 2026: 0 contributions</title></circle>
-<circle cx="223.93" cy="265.00" r="5" fill="transparent"><title>31 January 2026: 0 contributions</title></circle>
-<circle cx="226.96" cy="265.00" r="5" fill="transparent"><title>01 February 2026: 0 contributions</title></circle>
-<circle cx="230.00" cy="265.00" r="5" fill="transparent"><title>02 February 2026: 0 contributions</title></circle>
-<circle cx="230.00" cy="265.00" r="2.5" fill="#ffffff"><title>02 February 2026: 0 contributions</title></circle>
-<circle cx="233.04" cy="265.00" r="5" fill="transparent"><title>03 February 2026: 0 contributions</title></circle>
-<circle cx="236.07" cy="265.00" r="5" fill="transparent"><title>04 February 2026: 0 contributions</title></circle>
-<circle cx="239.11" cy="265.00" r="5" fill="transparent"><title>05 February 2026: 0 contributions</title></circle>
-<circle cx="242.14" cy="265.00" r="5" fill="transparent"><title>06 February 2026: 0 contributions</title></circle>
-<circle cx="245.18" cy="265.00" r="5" fill="transparent"><title>07 February 2026: 0 contributions</title></circle>
-<circle cx="248.21" cy="265.00" r="5" fill="transparent"><title>08 February 2026: 0 contributions</title></circle>
-<circle cx="251.25" cy="265.00" r="5" fill="transparent"><title>09 February 2026: 0 contributions</title></circle>
-<circle cx="251.25" cy="265.00" r="2.5" fill="#ffffff"><title>09 February 2026: 0 contributions</title></circle>
-<circle cx="254.29" cy="265.00" r="5" fill="transparent"><title>10 February 2026: 0 contributions</title></circle>
-<circle cx="257.32" cy="244.55" r="5" fill="transparent"><title>11 February 2026: 10 contributions</title></circle>
-<circle cx="260.36" cy="265.00" r="5" fill="transparent"><title>12 February 2026: 0 contributions</title></circle>
-<circle cx="263.39" cy="265.00" r="5" fill="transparent"><title>13 February 2026: 0 contributions</title></circle>
-<circle cx="266.43" cy="42.05" r="5" fill="transparent"><title>14 February 2026: 109 contributions</title></circle>
-<circle cx="269.46" cy="265.00" r="5" fill="transparent"><title>15 February 2026: 0 contributions</title></circle>
-<circle cx="272.50" cy="265.00" r="5" fill="transparent"><title>16 February 2026: 0 contributions</title></circle>
-<circle cx="272.50" cy="265.00" r="2.5" fill="#ffffff"><title>16 February 2026: 0 contributions</title></circle>
-<circle cx="275.54" cy="265.00" r="5" fill="transparent"><title>17 February 2026: 0 contributions</title></circle>
-<circle cx="278.57" cy="265.00" r="5" fill="transparent"><title>18 February 2026: 0 contributions</title></circle>
-<circle cx="281.61" cy="265.00" r="5" fill="transparent"><title>19 February 2026: 0 contributions</title></circle>
-<circle cx="284.64" cy="265.00" r="5" fill="transparent"><title>20 February 2026: 0 contributions</title></circle>
-<circle cx="287.68" cy="265.00" r="5" fill="transparent"><title>21 February 2026: 0 contributions</title></circle>
-<circle cx="290.71" cy="265.00" r="5" fill="transparent"><title>22 February 2026: 0 contributions</title></circle>
-<circle cx="293.75" cy="265.00" r="5" fill="transparent"><title>23 February 2026: 0 contributions</title></circle>
-<circle cx="293.75" cy="265.00" r="2.5" fill="#ffffff"><title>23 February 2026: 0 contributions</title></circle>
-<circle cx="296.79" cy="265.00" r="5" fill="transparent"><title>24 February 2026: 0 contributions</title></circle>
-<circle cx="299.82" cy="265.00" r="5" fill="transparent"><title>25 February 2026: 0 contributions</title></circle>
-<circle cx="302.86" cy="265.00" r="5" fill="transparent"><title>26 February 2026: 0 contributions</title></circle>
-<circle cx="305.89" cy="265.00" r="5" fill="transparent"><title>27 February 2026: 0 contributions</title></circle>
-<circle cx="308.93" cy="265.00" r="5" fill="transparent"><title>28 February 2026: 0 contributions</title></circle>
-<circle cx="311.96" cy="265.00" r="5" fill="transparent"><title>01 March 2026: 0 contributions</title></circle>
-<circle cx="315.00" cy="265.00" r="5" fill="transparent"><title>02 March 2026: 0 contributions</title></circle>
-<circle cx="315.00" cy="265.00" r="2.5" fill="#ffffff"><title>02 March 2026: 0 contributions</title></circle>
-<circle cx="318.04" cy="265.00" r="5" fill="transparent"><title>03 March 2026: 0 contributions</title></circle>
-<circle cx="321.07" cy="265.00" r="5" fill="transparent"><title>04 March 2026: 0 contributions</title></circle>
-<circle cx="324.11" cy="265.00" r="5" fill="transparent"><title>05 March 2026: 0 contributions</title></circle>
-<circle cx="327.14" cy="265.00" r="5" fill="transparent"><title>06 March 2026: 0 contributions</title></circle>
-<circle cx="330.18" cy="265.00" r="5" fill="transparent"><title>07 March 2026: 0 contributions</title></circle>
-<circle cx="333.21" cy="265.00" r="5" fill="transparent"><title>08 March 2026: 0 contributions</title></circle>
-<circle cx="336.25" cy="265.00" r="5" fill="transparent"><title>09 March 2026: 0 contributions</title></circle>
-<circle cx="336.25" cy="265.00" r="2.5" fill="#ffffff"><title>09 March 2026: 0 contributions</title></circle>
-<circle cx="339.29" cy="265.00" r="5" fill="transparent"><title>10 March 2026: 0 contributions</title></circle>
-<circle cx="342.32" cy="265.00" r="5" fill="transparent"><title>11 March 2026: 0 contributions</title></circle>
-<circle cx="345.36" cy="265.00" r="5" fill="transparent"><title>12 March 2026: 0 contributions</title></circle>
-<circle cx="348.39" cy="265.00" r="5" fill="transparent"><title>13 March 2026: 0 contributions</title></circle>
-<circle cx="351.43" cy="265.00" r="5" fill="transparent"><title>14 March 2026: 0 contributions</title></circle>
-<circle cx="354.46" cy="265.00" r="5" fill="transparent"><title>15 March 2026: 0 contributions</title></circle>
-<circle cx="357.50" cy="265.00" r="5" fill="transparent"><title>16 March 2026: 0 contributions</title></circle>
-<circle cx="357.50" cy="265.00" r="2.5" fill="#ffffff"><title>16 March 2026: 0 contributions</title></circle>
-<circle cx="360.54" cy="265.00" r="5" fill="transparent"><title>17 March 2026: 0 contributions</title></circle>
-<circle cx="363.57" cy="265.00" r="5" fill="transparent"><title>18 March 2026: 0 contributions</title></circle>
-<circle cx="366.61" cy="265.00" r="5" fill="transparent"><title>19 March 2026: 0 contributions</title></circle>
-<circle cx="369.64" cy="265.00" r="5" fill="transparent"><title>20 March 2026: 0 contributions</title></circle>
-<circle cx="372.68" cy="265.00" r="5" fill="transparent"><title>21 March 2026: 0 contributions</title></circle>
-<circle cx="375.71" cy="265.00" r="5" fill="transparent"><title>22 March 2026: 0 contributions</title></circle>
-<circle cx="378.75" cy="265.00" r="5" fill="transparent"><title>23 March 2026: 0 contributions</title></circle>
-<circle cx="378.75" cy="265.00" r="2.5" fill="#ffffff"><title>23 March 2026: 0 contributions</title></circle>
-<circle cx="381.79" cy="265.00" r="5" fill="transparent"><title>24 March 2026: 0 contributions</title></circle>
-<circle cx="384.82" cy="265.00" r="5" fill="transparent"><title>25 March 2026: 0 contributions</title></circle>
-<circle cx="387.86" cy="265.00" r="5" fill="transparent"><title>26 March 2026: 0 contributions</title></circle>
-<circle cx="390.89" cy="265.00" r="5" fill="transparent"><title>27 March 2026: 0 contributions</title></circle>
-<circle cx="393.93" cy="265.00" r="5" fill="transparent"><title>28 March 2026: 0 contributions</title></circle>
-<circle cx="396.96" cy="265.00" r="5" fill="transparent"><title>29 March 2026: 0 contributions</title></circle>
-<circle cx="400.00" cy="265.00" r="5" fill="transparent"><title>30 March 2026: 0 contributions</title></circle>
-<circle cx="400.00" cy="265.00" r="2.5" fill="#ffffff"><title>30 March 2026: 0 contributions</title></circle>
-<circle cx="403.04" cy="265.00" r="5" fill="transparent"><title>31 March 2026: 0 contributions</title></circle>
-<circle cx="406.07" cy="265.00" r="5" fill="transparent"><title>01 April 2026: 0 contributions</title></circle>
-<circle cx="409.11" cy="265.00" r="5" fill="transparent"><title>02 April 2026: 0 contributions</title></circle>
-<circle cx="412.14" cy="265.00" r="5" fill="transparent"><title>03 April 2026: 0 contributions</title></circle>
-<circle cx="415.18" cy="265.00" r="5" fill="transparent"><title>04 April 2026: 0 contributions</title></circle>
-<circle cx="418.21" cy="265.00" r="5" fill="transparent"><title>05 April 2026: 0 contributions</title></circle>
-<circle cx="421.25" cy="246.59" r="5" fill="transparent"><title>06 April 2026: 9 contributions</title></circle>
-<circle cx="421.25" cy="246.59" r="2.5" fill="#ffffff"><title>06 April 2026: 9 contributions</title></circle>
-<circle cx="424.29" cy="217.95" r="5" fill="transparent"><title>07 April 2026: 23 contributions</title></circle>
-<circle cx="427.32" cy="265.00" r="5" fill="transparent"><title>08 April 2026: 0 contributions</title></circle>
-<circle cx="430.36" cy="265.00" r="5" fill="transparent"><title>09 April 2026: 0 contributions</title></circle>
-<circle cx="433.39" cy="265.00" r="5" fill="transparent"><title>10 April 2026: 0 contributions</title></circle>
-<circle cx="436.43" cy="265.00" r="5" fill="transparent"><title>11 April 2026: 0 contributions</title></circle>
-<circle cx="439.46" cy="265.00" r="5" fill="transparent"><title>12 April 2026: 0 contributions</title></circle>
-<circle cx="442.50" cy="265.00" r="5" fill="transparent"><title>13 April 2026: 0 contributions</title></circle>
-<circle cx="442.50" cy="265.00" r="2.5" fill="#ffffff"><title>13 April 2026: 0 contributions</title></circle>
-<circle cx="445.54" cy="265.00" r="5" fill="transparent"><title>14 April 2026: 0 contributions</title></circle>
-<circle cx="448.57" cy="265.00" r="5" fill="transparent"><title>15 April 2026: 0 contributions</title></circle>
-<circle cx="451.61" cy="265.00" r="5" fill="transparent"><title>16 April 2026: 0 contributions</title></circle>
-<circle cx="454.64" cy="265.00" r="5" fill="transparent"><title>17 April 2026: 0 contributions</title></circle>
-<circle cx="457.68" cy="265.00" r="5" fill="transparent"><title>18 April 2026: 0 contributions</title></circle>
-<circle cx="460.71" cy="265.00" r="5" fill="transparent"><title>19 April 2026: 0 contributions</title></circle>
-<circle cx="463.75" cy="265.00" r="5" fill="transparent"><title>20 April 2026: 0 contributions</title></circle>
-<circle cx="463.75" cy="265.00" r="2.5" fill="#ffffff"><title>20 April 2026: 0 contributions</title></circle>
-<circle cx="466.79" cy="265.00" r="5" fill="transparent"><title>21 April 2026: 0 contributions</title></circle>
-<circle cx="469.82" cy="265.00" r="5" fill="transparent"><title>22 April 2026: 0 contributions</title></circle>
-<circle cx="472.86" cy="265.00" r="5" fill="transparent"><title>23 April 2026: 0 contributions</title></circle>
-<circle cx="475.89" cy="265.00" r="5" fill="transparent"><title>24 April 2026: 0 contributions</title></circle>
-<circle cx="478.93" cy="265.00" r="5" fill="transparent"><title>25 April 2026: 0 contributions</title></circle>
-<circle cx="481.96" cy="265.00" r="5" fill="transparent"><title>26 April 2026: 0 contributions</title></circle>
-<circle cx="485.00" cy="265.00" r="5" fill="transparent"><title>27 April 2026: 0 contributions</title></circle>
-<circle cx="485.00" cy="265.00" r="2.5" fill="#ffffff"><title>27 April 2026: 0 contributions</title></circle>
-<circle cx="488.04" cy="265.00" r="5" fill="transparent"><title>28 April 2026: 0 contributions</title></circle>
-<circle cx="491.07" cy="265.00" r="5" fill="transparent"><title>29 April 2026: 0 contributions</title></circle>
-<circle cx="494.11" cy="265.00" r="5" fill="transparent"><title>30 April 2026: 0 contributions</title></circle>
-<circle cx="497.14" cy="265.00" r="5" fill="transparent"><title>01 May 2026: 0 contributions</title></circle>
-<circle cx="500.18" cy="265.00" r="5" fill="transparent"><title>02 May 2026: 0 contributions</title></circle>
-<circle cx="503.21" cy="265.00" r="5" fill="transparent"><title>03 May 2026: 0 contributions</title></circle>
-<circle cx="506.25" cy="265.00" r="5" fill="transparent"><title>04 May 2026: 0 contributions</title></circle>
-<circle cx="506.25" cy="265.00" r="2.5" fill="#ffffff"><title>04 May 2026: 0 contributions</title></circle>
-<circle cx="509.29" cy="265.00" r="5" fill="transparent"><title>05 May 2026: 0 contributions</title></circle>
-<circle cx="512.32" cy="265.00" r="5" fill="transparent"><title>06 May 2026: 0 contributions</title></circle>
-<circle cx="515.36" cy="265.00" r="5" fill="transparent"><title>07 May 2026: 0 contributions</title></circle>
-<circle cx="518.39" cy="265.00" r="5" fill="transparent"><title>08 May 2026: 0 contributions</title></circle>
-<circle cx="521.43" cy="265.00" r="5" fill="transparent"><title>09 May 2026: 0 contributions</title></circle>
-<circle cx="524.46" cy="265.00" r="5" fill="transparent"><title>10 May 2026: 0 contributions</title></circle>
-<circle cx="527.50" cy="265.00" r="5" fill="transparent"><title>11 May 2026: 0 contributions</title></circle>
-<circle cx="527.50" cy="265.00" r="2.5" fill="#ffffff"><title>11 May 2026: 0 contributions</title></circle>
-<circle cx="530.54" cy="265.00" r="5" fill="transparent"><title>12 May 2026: 0 contributions</title></circle>
-<circle cx="533.57" cy="265.00" r="5" fill="transparent"><title>13 May 2026: 0 contributions</title></circle>
-<circle cx="536.61" cy="265.00" r="5" fill="transparent"><title>14 May 2026: 0 contributions</title></circle>
-<circle cx="539.64" cy="265.00" r="5" fill="transparent"><title>15 May 2026: 0 contributions</title></circle>
-<circle cx="542.68" cy="236.36" r="5" fill="transparent"><title>16 May 2026: 14 contributions</title></circle>
-<circle cx="545.71" cy="262.95" r="5" fill="transparent"><title>17 May 2026: 1 contributions</title></circle>
-<circle cx="548.75" cy="262.95" r="5" fill="transparent"><title>18 May 2026: 1 contributions</title></circle>
-<circle cx="548.75" cy="262.95" r="2.5" fill="#ffffff"><title>18 May 2026: 1 contributions</title></circle>
-<circle cx="551.79" cy="265.00" r="5" fill="transparent"><title>19 May 2026: 0 contributions</title></circle>
-<circle cx="554.82" cy="265.00" r="5" fill="transparent"><title>20 May 2026: 0 contributions</title></circle>
-<circle cx="557.86" cy="265.00" r="5" fill="transparent"><title>21 May 2026: 0 contributions</title></circle>
-<circle cx="560.89" cy="265.00" r="5" fill="transparent"><title>22 May 2026: 0 contributions</title></circle>
-<circle cx="563.93" cy="265.00" r="5" fill="transparent"><title>23 May 2026: 0 contributions</title></circle>
-<circle cx="566.96" cy="265.00" r="5" fill="transparent"><title>24 May 2026: 0 contributions</title></circle>
-<circle cx="570.00" cy="265.00" r="5" fill="transparent"><title>25 May 2026: 0 contributions</title></circle>
-<circle cx="570.00" cy="265.00" r="2.5" fill="#ffffff"><title>25 May 2026: 0 contributions</title></circle>
-<circle cx="573.04" cy="265.00" r="5" fill="transparent"><title>26 May 2026: 0 contributions</title></circle>
-<circle cx="576.07" cy="265.00" r="5" fill="transparent"><title>27 May 2026: 0 contributions</title></circle>
-<circle cx="579.11" cy="265.00" r="5" fill="transparent"><title>28 May 2026: 0 contributions</title></circle>
-<circle cx="582.14" cy="250.68" r="5" fill="transparent"><title>29 May 2026: 7 contributions</title></circle>
-<circle cx="585.18" cy="265.00" r="5" fill="transparent"><title>30 May 2026: 0 contributions</title></circle>
-<circle cx="588.21" cy="265.00" r="5" fill="transparent"><title>31 May 2026: 0 contributions</title></circle>
-<circle cx="591.25" cy="256.82" r="5" fill="transparent"><title>01 June 2026: 4 contributions</title></circle>
-<circle cx="591.25" cy="256.82" r="2.5" fill="#ffffff"><title>01 June 2026: 4 contributions</title></circle>
-<circle cx="594.29" cy="258.86" r="5" fill="transparent"><title>02 June 2026: 3 contributions</title></circle>
-<circle cx="597.32" cy="265.00" r="5" fill="transparent"><title>03 June 2026: 0 contributions</title></circle>
-<circle cx="600.36" cy="265.00" r="5" fill="transparent"><title>04 June 2026: 0 contributions</title></circle>
-<circle cx="603.39" cy="265.00" r="5" fill="transparent"><title>05 June 2026: 0 contributions</title></circle>
-<circle cx="606.43" cy="265.00" r="5" fill="transparent"><title>06 June 2026: 0 contributions</title></circle>
-<circle cx="609.46" cy="265.00" r="5" fill="transparent"><title>07 June 2026: 0 contributions</title></circle>
-<circle cx="612.50" cy="265.00" r="5" fill="transparent"><title>08 June 2026: 0 contributions</title></circle>
-<circle cx="612.50" cy="265.00" r="2.5" fill="#ffffff"><title>08 June 2026: 0 contributions</title></circle>
-<circle cx="615.54" cy="246.59" r="5" fill="transparent"><title>09 June 2026: 9 contributions</title></circle>
-<circle cx="618.57" cy="265.00" r="5" fill="transparent"><title>10 June 2026: 0 contributions</title></circle>
-<circle cx="621.61" cy="265.00" r="5" fill="transparent"><title>11 June 2026: 0 contributions</title></circle>
-<circle cx="624.64" cy="265.00" r="5" fill="transparent"><title>12 June 2026: 0 contributions</title></circle>
-<circle cx="627.68" cy="265.00" r="5" fill="transparent"><title>13 June 2026: 0 contributions</title></circle>
-<circle cx="630.71" cy="265.00" r="5" fill="transparent"><title>14 June 2026: 0 contributions</title></circle>
-<circle cx="633.75" cy="244.55" r="5" fill="transparent"><title>15 June 2026: 10 contributions</title></circle>
-<circle cx="633.75" cy="244.55" r="2.5" fill="#ffffff"><title>15 June 2026: 10 contributions</title></circle>
-<circle cx="636.79" cy="265.00" r="5" fill="transparent"><title>16 June 2026: 0 contributions</title></circle>
-<circle cx="639.82" cy="265.00" r="5" fill="transparent"><title>17 June 2026: 0 contributions</title></circle>
-<circle cx="642.86" cy="265.00" r="5" fill="transparent"><title>18 June 2026: 0 contributions</title></circle>
-<circle cx="645.89" cy="265.00" r="5" fill="transparent"><title>19 June 2026: 0 contributions</title></circle>
-<circle cx="648.93" cy="265.00" r="5" fill="transparent"><title>20 June 2026: 0 contributions</title></circle>
-<circle cx="651.96" cy="265.00" r="5" fill="transparent"><title>21 June 2026: 0 contributions</title></circle>
-<circle cx="655.00" cy="265.00" r="5" fill="transparent"><title>22 June 2026: 0 contributions</title></circle>
-<circle cx="655.00" cy="265.00" r="2.5" fill="#ffffff"><title>22 June 2026: 0 contributions</title></circle>
-<circle cx="658.04" cy="265.00" r="5" fill="transparent"><title>23 June 2026: 0 contributions</title></circle>
-<circle cx="661.07" cy="265.00" r="5" fill="transparent"><title>24 June 2026: 0 contributions</title></circle>
-<circle cx="664.11" cy="265.00" r="5" fill="transparent"><title>25 June 2026: 0 contributions</title></circle>
-<circle cx="667.14" cy="265.00" r="5" fill="transparent"><title>26 June 2026: 0 contributions</title></circle>
-<circle cx="670.18" cy="265.00" r="5" fill="transparent"><title>27 June 2026: 0 contributions</title></circle>
-<circle cx="673.21" cy="265.00" r="5" fill="transparent"><title>28 June 2026: 0 contributions</title></circle>
-<circle cx="676.25" cy="265.00" r="5" fill="transparent"><title>29 June 2026: 0 contributions</title></circle>
-<circle cx="676.25" cy="265.00" r="2.5" fill="#ffffff"><title>29 June 2026: 0 contributions</title></circle>
-<circle cx="679.29" cy="265.00" r="5" fill="transparent"><title>30 June 2026: 0 contributions</title></circle>
-<circle cx="682.32" cy="265.00" r="5" fill="transparent"><title>01 July 2026: 0 contributions</title></circle>
-<circle cx="685.36" cy="265.00" r="5" fill="transparent"><title>02 July 2026: 0 contributions</title></circle>
-<circle cx="688.39" cy="265.00" r="5" fill="transparent"><title>03 July 2026: 0 contributions</title></circle>
-<circle cx="691.43" cy="265.00" r="5" fill="transparent"><title>04 July 2026: 0 contributions</title></circle>
-<circle cx="694.46" cy="265.00" r="5" fill="transparent"><title>05 July 2026: 0 contributions</title></circle>
-<circle cx="697.50" cy="265.00" r="5" fill="transparent"><title>06 July 2026: 0 contributions</title></circle>
-<circle cx="697.50" cy="265.00" r="2.5" fill="#ffffff"><title>06 July 2026: 0 contributions</title></circle>
-<circle cx="700.54" cy="265.00" r="5" fill="transparent"><title>07 July 2026: 0 contributions</title></circle>
-<circle cx="703.57" cy="265.00" r="5" fill="transparent"><title>08 July 2026: 0 contributions</title></circle>
-<circle cx="706.61" cy="265.00" r="5" fill="transparent"><title>09 July 2026: 0 contributions</title></circle>
-<circle cx="709.64" cy="265.00" r="5" fill="transparent"><title>10 July 2026: 0 contributions</title></circle>
-<circle cx="712.68" cy="265.00" r="5" fill="transparent"><title>11 July 2026: 0 contributions</title></circle>
-<circle cx="715.71" cy="265.00" r="5" fill="transparent"><title>12 July 2026: 0 contributions</title></circle>
-<circle cx="718.75" cy="265.00" r="5" fill="transparent"><title>13 July 2026: 0 contributions</title></circle>
-<circle cx="718.75" cy="265.00" r="2.5" fill="#ffffff"><title>13 July 2026: 0 contributions</title></circle>
-<circle cx="721.79" cy="265.00" r="5" fill="transparent"><title>14 July 2026: 0 contributions</title></circle>
-<circle cx="724.82" cy="265.00" r="5" fill="transparent"><title>15 July 2026: 0 contributions</title></circle>
-<circle cx="727.86" cy="265.00" r="5" fill="transparent"><title>16 July 2026: 0 contributions</title></circle>
-<circle cx="730.89" cy="265.00" r="5" fill="transparent"><title>17 July 2026: 0 contributions</title></circle>
-<circle cx="733.93" cy="265.00" r="5" fill="transparent"><title>18 July 2026: 0 contributions</title></circle>
-<circle cx="736.96" cy="265.00" r="5" fill="transparent"><title>19 July 2026: 0 contributions</title></circle>
-<circle cx="740.00" cy="265.00" r="5" fill="transparent"><title>20 July 2026: 0 contributions</title></circle>
-<circle cx="740.00" cy="265.00" r="2.5" fill="#ffffff"><title>20 July 2026: 0 contributions</title></circle>
-<circle cx="743.04" cy="265.00" r="5" fill="transparent"><title>21 July 2026: 0 contributions</title></circle>
-<circle cx="746.07" cy="265.00" r="5" fill="transparent"><title>22 July 2026: 0 contributions</title></circle>
-<circle cx="749.11" cy="265.00" r="5" fill="transparent"><title>23 July 2026: 0 contributions</title></circle>
-<circle cx="752.14" cy="265.00" r="5" fill="transparent"><title>24 July 2026: 0 contributions</title></circle>
-<circle cx="755.18" cy="265.00" r="5" fill="transparent"><title>25 July 2026: 0 contributions</title></circle>
-<circle cx="758.21" cy="265.00" r="5" fill="transparent"><title>26 July 2026: 0 contributions</title></circle>
-<circle cx="761.25" cy="265.00" r="5" fill="transparent"><title>27 July 2026: 0 contributions</title></circle>
-<circle cx="761.25" cy="265.00" r="2.5" fill="#ffffff"><title>27 July 2026: 0 contributions</title></circle>
-<circle cx="764.29" cy="265.00" r="5" fill="transparent"><title>28 July 2026: 0 contributions</title></circle>
-<circle cx="767.32" cy="265.00" r="5" fill="transparent"><title>29 July 2026: 0 contributions</title></circle>
-<circle cx="770.36" cy="265.00" r="5" fill="transparent"><title>30 July 2026: 0 contributions</title></circle>
-<circle cx="773.39" cy="265.00" r="5" fill="transparent"><title>31 July 2026: 0 contributions</title></circle>
-<circle cx="776.43" cy="154.55" r="5" fill="transparent"><title>01 August 2026: 54 contributions</title></circle>
-<circle cx="779.46" cy="211.82" r="5" fill="transparent"><title>02 August 2026: 26 contributions</title></circle>
-<circle cx="782.50" cy="265.00" r="5" fill="transparent"><title>03 August 2026: 0 contributions</title></circle>
-<circle cx="782.50" cy="265.00" r="2.5" fill="#ffffff"><title>03 August 2026: 0 contributions</title></circle>
-<circle cx="785.54" cy="265.00" r="5" fill="transparent"><title>04 August 2026: 0 contributions</title></circle>
-<circle cx="788.57" cy="265.00" r="5" fill="transparent"><title>05 August 2026: 0 contributions</title></circle>
-<circle cx="791.61" cy="215.91" r="5" fill="transparent"><title>06 August 2026: 24 contributions</title></circle>
-<circle cx="794.64" cy="250.68" r="5" fill="transparent"><title>07 August 2026: 7 contributions</title></circle>
-<circle cx="797.68" cy="260.91" r="5" fill="transparent"><title>08 August 2026: 2 contributions</title></circle>
-<circle cx="800.71" cy="250.68" r="5" fill="transparent"><title>09 August 2026: 7 contributions</title></circle>
-<circle cx="803.75" cy="265.00" r="5" fill="transparent"><title>10 August 2026: 0 contributions</title></circle>
-<circle cx="803.75" cy="265.00" r="2.5" fill="#ffffff"><title>10 August 2026: 0 contributions</title></circle>
-<circle cx="806.79" cy="256.82" r="5" fill="transparent"><title>11 August 2026: 4 contributions</title></circle>
-<circle cx="809.82" cy="242.50" r="5" fill="transparent"><title>12 August 2026: 11 contributions</title></circle>
-<circle cx="812.86" cy="252.73" r="5" fill="transparent"><title>13 August 2026: 6 contributions</title></circle>
-<circle cx="815.89" cy="248.64" r="5" fill="transparent"><title>14 August 2026: 8 contributions</title></circle>
-<circle cx="818.93" cy="265.00" r="5" fill="transparent"><title>15 August 2026: 0 contributions</title></circle>
-<circle cx="821.96" cy="265.00" r="5" fill="transparent"><title>16 August 2026: 0 contributions</title></circle>
-<circle cx="825.00" cy="226.14" r="5" fill="transparent"><title>17 August 2026: 19 contributions</title></circle>
-<circle cx="825.00" cy="226.14" r="2.5" fill="#ffffff"><title>17 August 2026: 19 contributions</title></circle>
-<circle cx="828.04" cy="234.32" r="5" fill="transparent"><title>18 August 2026: 15 contributions</title></circle>
-<circle cx="831.07" cy="248.64" r="5" fill="transparent"><title>19 August 2026: 8 contributions</title></circle>
-<circle cx="834.11" cy="232.27" r="5" fill="transparent"><title>20 August 2026: 16 contributions</title></circle>
-<circle cx="837.14" cy="252.73" r="5" fill="transparent"><title>21 August 2026: 6 contributions</title></circle>
-<circle cx="840.18" cy="265.00" r="5" fill="transparent"><title>22 August 2026: 0 contributions</title></circle>
-<circle cx="843.21" cy="234.32" r="5" fill="transparent"><title>23 August 2026: 15 contributions</title></circle>
-<circle cx="846.25" cy="256.82" r="5" fill="transparent"><title>24 August 2026: 4 contributions</title></circle>
-<circle cx="846.25" cy="256.82" r="2.5" fill="#ffffff"><title>24 August 2026: 4 contributions</title></circle>
-<circle cx="849.29" cy="256.82" r="5" fill="transparent"><title>25 August 2026: 4 contributions</title></circle>
-<circle cx="852.32" cy="265.00" r="5" fill="transparent"><title>26 August 2026: 0 contributions</title></circle>
-<circle cx="855.36" cy="265.00" r="5" fill="transparent"><title>27 August 2026: 0 contributions</title></circle>
-<circle cx="858.39" cy="265.00" r="5" fill="transparent"><title>28 August 2026: 0 contributions</title></circle>
-<circle cx="861.43" cy="265.00" r="5" fill="transparent"><title>29 August 2026: 0 contributions</title></circle>
-<circle cx="864.46" cy="265.00" r="5" fill="transparent"><title>30 August 2026: 0 contributions</title></circle>
-<circle cx="867.50" cy="265.00" r="5" fill="transparent"><title>31 August 2026: 0 contributions</title></circle>
-<circle cx="867.50" cy="265.00" r="2.5" fill="#ffffff"><title>31 August 2026: 0 contributions</title></circle>
-<circle cx="870.54" cy="265.00" r="5" fill="transparent"><title>01 September 2026: 0 contributions</title></circle>
-<circle cx="873.57" cy="265.00" r="5" fill="transparent"><title>02 September 2026: 0 contributions</title></circle>
-<circle cx="876.61" cy="265.00" r="5" fill="transparent"><title>03 September 2026: 0 contributions</title></circle>
-<circle cx="879.64" cy="265.00" r="5" fill="transparent"><title>04 September 2026: 0 contributions</title></circle>
-<circle cx="882.68" cy="265.00" r="5" fill="transparent"><title>05 September 2026: 0 contributions</title></circle>
-<circle cx="885.71" cy="265.00" r="5" fill="transparent"><title>06 September 2026: 0 contributions</title></circle>
-<circle cx="888.75" cy="265.00" r="5" fill="transparent"><title>07 September 2026: 0 contributions</title></circle>
-<circle cx="888.75" cy="265.00" r="2.5" fill="#ffffff"><title>07 September 2026: 0 contributions</title></circle>
-<circle cx="891.79" cy="260.91" r="5" fill="transparent"><title>08 September 2026: 2 contributions</title></circle>
-<circle cx="894.82" cy="265.00" r="5" fill="transparent"><title>09 September 2026: 0 contributions</title></circle>
-<circle cx="897.86" cy="265.00" r="5" fill="transparent"><title>10 September 2026: 0 contributions</title></circle>
-<circle cx="900.89" cy="265.00" r="5" fill="transparent"><title>11 September 2026: 0 contributions</title></circle>
-<circle cx="903.93" cy="265.00" r="5" fill="transparent"><title>12 September 2026: 0 contributions</title></circle>
-<circle cx="906.96" cy="265.00" r="5" fill="transparent"><title>13 September 2026: 0 contributions</title></circle>
-<circle cx="910.00" cy="254.77" r="5" fill="transparent"><title>14 September 2026: 5 contributions</title></circle>
-<circle cx="910.00" cy="254.77" r="2.5" fill="#ffffff"><title>14 September 2026: 5 contributions</title></circle>
-<circle cx="913.04" cy="265.00" r="5" fill="transparent"><title>15 September 2026: 0 contributions</title></circle>
-<circle cx="916.07" cy="265.00" r="5" fill="transparent"><title>16 September 2026: 0 contributions</title></circle>
-<circle cx="919.11" cy="265.00" r="5" fill="transparent"><title>17 September 2026: 0 contributions</title></circle>
-<circle cx="922.14" cy="252.73" r="5" fill="transparent"><title>18 September 2026: 6 contributions</title></circle>
-<circle cx="925.18" cy="265.00" r="5" fill="transparent"><title>19 September 2026: 0 contributions</title></circle>
-<circle cx="928.21" cy="265.00" r="5" fill="transparent"><title>20 September 2026: 0 contributions</title></circle>
-<circle cx="931.25" cy="265.00" r="5" fill="transparent"><title>21 September 2026: 0 contributions</title></circle>
-<circle cx="931.25" cy="265.00" r="2.5" fill="#ffffff"><title>21 September 2026: 0 contributions</title></circle>
-<circle cx="934.29" cy="265.00" r="5" fill="transparent"><title>22 September 2026: 0 contributions</title></circle>
-<circle cx="937.32" cy="265.00" r="5" fill="transparent"><title>23 September 2026: 0 contributions</title></circle>
-<circle cx="940.36" cy="265.00" r="5" fill="transparent"><title>24 September 2026: 0 contributions</title></circle>
-<circle cx="943.39" cy="265.00" r="5" fill="transparent"><title>25 September 2026: 0 contributions</title></circle>
-<circle cx="946.43" cy="265.00" r="5" fill="transparent"><title>26 September 2026: 0 contributions</title></circle>
-<circle cx="949.46" cy="265.00" r="5" fill="transparent"><title>27 September 2026: 0 contributions</title></circle>
-<circle cx="952.50" cy="265.00" r="5" fill="transparent"><title>28 September 2026: 0 contributions</title></circle>
-<circle cx="952.50" cy="265.00" r="2.5" fill="#ffffff"><title>28 September 2026: 0 contributions</title></circle>
-<circle cx="955.54" cy="265.00" r="5" fill="transparent"><title>29 September 2026: 0 contributions</title></circle>
-<circle cx="958.57" cy="265.00" r="5" fill="transparent"><title>30 September 2026: 0 contributions</title></circle>
-<circle cx="961.61" cy="265.00" r="5" fill="transparent"><title>01 October 2026: 0 contributions</title></circle>
-<circle cx="964.64" cy="265.00" r="5" fill="transparent"><title>02 October 2026: 0 contributions</title></circle>
-<circle cx="967.68" cy="265.00" r="5" fill="transparent"><title>03 October 2026: 0 contributions</title></circle>
-<circle cx="970.71" cy="265.00" r="5" fill="transparent"><title>04 October 2026: 0 contributions</title></circle>
-<circle cx="973.75" cy="265.00" r="5" fill="transparent"><title>05 October 2026: 0 contributions</title></circle>
-<circle cx="973.75" cy="265.00" r="2.5" fill="#ffffff"><title>05 October 2026: 0 contributions</title></circle>
-<circle cx="976.79" cy="265.00" r="5" fill="transparent"><title>06 October 2026: 0 contributions</title></circle>
-<circle cx="979.82" cy="265.00" r="5" fill="transparent"><title>07 October 2026: 0 contributions</title></circle>
-<circle cx="982.86" cy="265.00" r="5" fill="transparent"><title>08 October 2026: 0 contributions</title></circle>
-<circle cx="985.89" cy="265.00" r="5" fill="transparent"><title>09 October 2026: 0 contributions</title></circle>
-<circle cx="988.93" cy="265.00" r="5" fill="transparent"><title>10 October 2026: 0 contributions</title></circle>
-<circle cx="991.96" cy="265.00" r="5" fill="transparent"><title>11 October 2026: 0 contributions</title></circle>
-<circle cx="995.00" cy="265.00" r="5" fill="transparent"><title>12 October 2026: 0 contributions</title></circle>
-<circle cx="995.00" cy="265.00" r="2.5" fill="#ffffff"><title>12 October 2026: 0 contributions</title></circle>
-<circle cx="998.04" cy="265.00" r="5" fill="transparent"><title>13 October 2026: 0 contributions</title></circle>
-<circle cx="1001.07" cy="213.86" r="5" fill="transparent"><title>14 October 2026: 25 contributions</title></circle>
-<circle cx="1004.11" cy="256.82" r="5" fill="transparent"><title>15 October 2026: 4 contributions</title></circle>
-<circle cx="1007.14" cy="265.00" r="5" fill="transparent"><title>16 October 2026: 0 contributions</title></circle>
-<circle cx="1010.18" cy="217.95" r="5" fill="transparent"><title>17 October 2026: 23 contributions</title></circle>
-<circle cx="1013.21" cy="244.55" r="5" fill="transparent"><title>18 October 2026: 10 contributions</title></circle>
-<circle cx="1016.25" cy="254.77" r="5" fill="transparent"><title>19 October 2026: 5 contributions</title></circle>
-<circle cx="1016.25" cy="254.77" r="2.5" fill="#ffffff"><title>19 October 2026: 5 contributions</title></circle>
-<circle cx="1019.29" cy="260.91" r="5" fill="transparent"><title>20 October 2026: 2 contributions</title></circle>
-<circle cx="1022.32" cy="256.82" r="5" fill="transparent"><title>21 October 2026: 4 contributions</title></circle>
-<circle cx="1025.36" cy="262.95" r="5" fill="transparent"><title>22 October 2026: 1 contributions</title></circle>
-<circle cx="1028.39" cy="236.36" r="5" fill="transparent"><title>23 October 2026: 14 contributions</title></circle>
-<circle cx="1031.43" cy="222.05" r="5" fill="transparent"><title>24 October 2026: 21 contributions</title></circle>
-<circle cx="1034.46" cy="236.36" r="5" fill="transparent"><title>25 October 2026: 14 contributions</title></circle>
-<circle cx="1037.50" cy="260.91" r="5" fill="transparent"><title>26 October 2026: 2 contributions</title></circle>
-<circle cx="1037.50" cy="260.91" r="2.5" fill="#ffffff"><title>26 October 2026: 2 contributions</title></circle>
-<circle cx="1040.54" cy="260.91" r="5" fill="transparent"><title>27 October 2026: 2 contributions</title></circle>
-<circle cx="1043.57" cy="250.68" r="5" fill="transparent"><title>28 October 2026: 7 contributions</title></circle>
-<circle cx="1046.61" cy="258.86" r="5" fill="transparent"><title>29 October 2026: 3 contributions</title></circle>
-<circle cx="1049.64" cy="250.68" r="5" fill="transparent"><title>30 October 2026: 7 contributions</title></circle>
-<circle cx="1052.68" cy="260.91" r="5" fill="transparent"><title>31 October 2026: 2 contributions</title></circle>
-<circle cx="1055.71" cy="258.86" r="5" fill="transparent"><title>01 November 2026: 3 contributions</title></circle>
-<circle cx="1058.75" cy="262.95" r="5" fill="transparent"><title>02 November 2026: 1 contributions</title></circle>
-<circle cx="1058.75" cy="262.95" r="2.5" fill="#ffffff"><title>02 November 2026: 1 contributions</title></circle>
-<circle cx="1061.79" cy="252.73" r="5" fill="transparent"><title>03 November 2026: 6 contributions</title></circle>
-<circle cx="1064.82" cy="258.86" r="5" fill="transparent"><title>04 November 2026: 3 contributions</title></circle>
-<circle cx="1067.86" cy="265.00" r="5" fill="transparent"><title>05 November 2026: 0 contributions</title></circle>
-<circle cx="1070.89" cy="262.95" r="5" fill="transparent"><title>06 November 2026: 1 contributions</title></circle>
-<circle cx="1073.93" cy="260.91" r="5" fill="transparent"><title>07 November 2026: 2 contributions</title></circle>
-<circle cx="1076.96" cy="260.91" r="5" fill="transparent"><title>08 November 2026: 2 contributions</title></circle>
-<circle cx="1080.00" cy="260.91" r="5" fill="transparent"><title>09 November 2026: 2 contributions</title></circle>
-<circle cx="1080.00" cy="260.91" r="2.5" fill="#ffffff"><title>09 November 2026: 2 contributions</title></circle>
-<circle cx="1083.04" cy="250.68" r="5" fill="transparent"><title>10 November 2026: 7 contributions</title></circle>
-<circle cx="1086.07" cy="265.00" r="5" fill="transparent"><title>11 November 2026: 0 contributions</title></circle>
-<circle cx="1089.11" cy="262.95" r="5" fill="transparent"><title>12 November 2026: 1 contributions</title></circle>
-<circle cx="1092.14" cy="256.82" r="5" fill="transparent"><title>13 November 2026: 4 contributions</title></circle>
-<circle cx="1095.18" cy="262.95" r="5" fill="transparent"><title>14 November 2026: 1 contributions</title></circle>
-<circle cx="1098.21" cy="244.55" r="5" fill="transparent"><title>15 November 2026: 10 contributions</title></circle>
-<circle cx="1101.25" cy="265.00" r="5" fill="transparent"><title>16 November 2026: 0 contributions</title></circle>
-<circle cx="1101.25" cy="265.00" r="2.5" fill="#ffffff"><title>16 November 2026: 0 contributions</title></circle>
-<circle cx="1104.29" cy="262.95" r="5" fill="transparent"><title>17 November 2026: 1 contributions</title></circle>
-<circle cx="1107.32" cy="246.59" r="5" fill="transparent"><title>18 November 2026: 9 contributions</title></circle>
-<circle cx="1110.36" cy="256.82" r="5" fill="transparent"><title>19 November 2026: 4 contributions</title></circle>
-<circle cx="1113.39" cy="260.91" r="5" fill="transparent"><title>20 November 2026: 2 contributions</title></circle>
-<circle cx="1116.43" cy="265.00" r="5" fill="transparent"><title>21 November 2026: 0 contributions</title></circle>
-<circle cx="1119.46" cy="242.50" r="5" fill="transparent"><title>22 November 2026: 11 contributions</title></circle>
-<circle cx="1122.50" cy="262.95" r="5" fill="transparent"><title>23 November 2026: 1 contributions</title></circle>
-<circle cx="1122.50" cy="262.95" r="2.5" fill="#ffffff"><title>23 November 2026: 1 contributions</title></circle>
-<circle cx="1125.54" cy="166.82" r="5" fill="transparent"><title>24 November 2026: 48 contributions</title></circle>
-<circle cx="1128.57" cy="244.55" r="5" fill="transparent"><title>25 November 2026: 10 contributions</title></circle>
-<circle cx="1131.61" cy="260.91" r="5" fill="transparent"><title>26 November 2026: 2 contributions</title></circle>
-<circle cx="1134.64" cy="262.95" r="5" fill="transparent"><title>27 November 2026: 1 contributions</title></circle>
-<circle cx="1137.68" cy="240.45" r="5" fill="transparent"><title>28 November 2026: 12 contributions</title></circle>
-<circle cx="1140.71" cy="246.59" r="5" fill="transparent"><title>29 November 2026: 9 contributions</title></circle>
-<circle cx="1143.75" cy="262.95" r="5" fill="transparent"><title>30 November 2026: 1 contributions</title></circle>
-<circle cx="1143.75" cy="262.95" r="2.5" fill="#ffffff"><title>30 November 2026: 1 contributions</title></circle>
-<circle cx="1146.79" cy="248.64" r="5" fill="transparent"><title>01 December 2026: 8 contributions</title></circle>
-<circle cx="1149.82" cy="242.50" r="5" fill="transparent"><title>02 December 2026: 11 contributions</title></circle>
-<circle cx="1152.86" cy="256.82" r="5" fill="transparent"><title>03 December 2026: 4 contributions</title></circle>
-<circle cx="1155.89" cy="258.86" r="5" fill="transparent"><title>04 December 2026: 3 contributions</title></circle>
-<circle cx="1158.93" cy="185.23" r="5" fill="transparent"><title>05 December 2026: 39 contributions</title></circle>
-<circle cx="1161.96" cy="260.91" r="5" fill="transparent"><title>06 December 2026: 2 contributions</title></circle>
-<circle cx="1165.00" cy="250.68" r="5" fill="transparent"><title>07 December 2026: 7 contributions</title></circle>
-<circle cx="1165.00" cy="250.68" r="2.5" fill="#ffffff"><title>07 December 2026: 7 contributions</title></circle>
-<line x1="60.00" y1="265" x2="60.00" y2="271" stroke="#8b949e"/>
-<text x="60.00" y="318" fill="#8b949e" font-size="10" text-anchor="middle" font-family="Arial">08 Dec</text>
-<line x1="102.50" y1="265" x2="102.50" y2="271" stroke="#8b949e"/>
-<text x="102.50" y="318" fill="#8b949e" font-size="10" text-anchor="middle" font-family="Arial">22 Dec</text>
-<line x1="145.00" y1="265" x2="145.00" y2="271" stroke="#8b949e"/>
-<text x="145.00" y="318" fill="#8b949e" font-size="10" text-anchor="middle" font-family="Arial">05 Jan</text>
-<line x1="187.50" y1="265" x2="187.50" y2="271" stroke="#8b949e"/>
-<text x="187.50" y="318" fill="#8b949e" font-size="10" text-anchor="middle" font-family="Arial">19 Jan</text>
-<line x1="230.00" y1="265" x2="230.00" y2="271" stroke="#8b949e"/>
-<text x="230.00" y="318" fill="#8b949e" font-size="10" text-anchor="middle" font-family="Arial">02 Feb</text>
-<line x1="272.50" y1="265" x2="272.50" y2="271" stroke="#8b949e"/>
-<text x="272.50" y="318" fill="#8b949e" font-size="10" text-anchor="middle" font-family="Arial">16 Feb</text>
-<line x1="315.00" y1="265" x2="315.00" y2="271" stroke="#8b949e"/>
-<text x="315.00" y="318" fill="#8b949e" font-size="10" text-anchor="middle" font-family="Arial">02 Mar</text>
-<line x1="357.50" y1="265" x2="357.50" y2="271" stroke="#8b949e"/>
-<text x="357.50" y="318" fill="#8b949e" font-size="10" text-anchor="middle" font-family="Arial">16 Mar</text>
-<line x1="400.00" y1="265" x2="400.00" y2="271" stroke="#8b949e"/>
-<text x="400.00" y="318" fill="#8b949e" font-size="10" text-anchor="middle" font-family="Arial">30 Mar</text>
-<line x1="442.50" y1="265" x2="442.50" y2="271" stroke="#8b949e"/>
-<text x="442.50" y="318" fill="#8b949e" font-size="10" text-anchor="middle" font-family="Arial">13 Apr</text>
-<line x1="485.00" y1="265" x2="485.00" y2="271" stroke="#8b949e"/>
-<text x="485.00" y="318" fill="#8b949e" font-size="10" text-anchor="middle" font-family="Arial">27 Apr</text>
-<line x1="527.50" y1="265" x2="527.50" y2="271" stroke="#8b949e"/>
-<text x="527.50" y="318" fill="#8b949e" font-size="10" text-anchor="middle" font-family="Arial">11 May</text>
-<line x1="570.00" y1="265" x2="570.00" y2="271" stroke="#8b949e"/>
-<text x="570.00" y="318" fill="#8b949e" font-size="10" text-anchor="middle" font-family="Arial">25 May</text>
-<line x1="612.50" y1="265" x2="612.50" y2="271" stroke="#8b949e"/>
-<text x="612.50" y="318" fill="#8b949e" font-size="10" text-anchor="middle" font-family="Arial">08 Jun</text>
-<line x1="655.00" y1="265" x2="655.00" y2="271" stroke="#8b949e"/>
-<text x="655.00" y="318" fill="#8b949e" font-size="10" text-anchor="middle" font-family="Arial">22 Jun</text>
-<line x1="697.50" y1="265" x2="697.50" y2="271" stroke="#8b949e"/>
-<text x="697.50" y="318" fill="#8b949e" font-size="10" text-anchor="middle" font-family="Arial">06 Jul</text>
-<line x1="740.00" y1="265" x2="740.00" y2="271" stroke="#8b949e"/>
-<text x="740.00" y="318" fill="#8b949e" font-size="10" text-anchor="middle" font-family="Arial">20 Jul</text>
-<line x1="782.50" y1="265" x2="782.50" y2="271" stroke="#8b949e"/>
-<text x="782.50" y="318" fill="#8b949e" font-size="10" text-anchor="middle" font-family="Arial">03 Aug</text>
-<line x1="825.00" y1="265" x2="825.00" y2="271" stroke="#8b949e"/>
-<text x="825.00" y="318" fill="#8b949e" font-size="10" text-anchor="middle" font-family="Arial">17 Aug</text>
-<line x1="867.50" y1="265" x2="867.50" y2="271" stroke="#8b949e"/>
-<text x="867.50" y="318" fill="#8b949e" font-size="10" text-anchor="middle" font-family="Arial">31 Aug</text>
-<line x1="910.00" y1="265" x2="910.00" y2="271" stroke="#8b949e"/>
-<text x="910.00" y="318" fill="#8b949e" font-size="10" text-anchor="middle" font-family="Arial">14 Sep</text>
-<line x1="952.50" y1="265" x2="952.50" y2="271" stroke="#8b949e"/>
-<text x="952.50" y="318" fill="#8b949e" font-size="10" text-anchor="middle" font-family="Arial">28 Sep</text>
-<line x1="995.00" y1="265" x2="995.00" y2="271" stroke="#8b949e"/>
-<text x="995.00" y="318" fill="#8b949e" font-size="10" text-anchor="middle" font-family="Arial">12 Oct</text>
-<line x1="1037.50" y1="265" x2="1037.50" y2="271" stroke="#8b949e"/>
-<text x="1037.50" y="318" fill="#8b949e" font-size="10" text-anchor="middle" font-family="Arial">26 Oct</text>
-<line x1="1080.00" y1="265" x2="1080.00" y2="271" stroke="#8b949e"/>
-<text x="1080.00" y="318" fill="#8b949e" font-size="10" text-anchor="middle" font-family="Arial">09 Nov</text>
-<line x1="1122.50" y1="265" x2="1122.50" y2="271" stroke="#8b949e"/>
-<text x="1122.50" y="318" fill="#8b949e" font-size="10" text-anchor="middle" font-family="Arial">23 Nov</text>
-<line x1="1165.00" y1="265" x2="1165.00" y2="271" stroke="#8b949e"/>
-<text x="1165.00" y="318" fill="#8b949e" font-size="10" text-anchor="middle" font-family="Arial">07 Dec</text>
+<text x="80" y="38" fill="#ffffff" font-size="25" font-weight="bold" font-family="Arial">My GitHub Contribution Graph</text>
+<text x="80" y="62" fill="#8b949e" font-size="14" font-family="Arial">Daily contributions · Last 31 days</text>
+<line x1="80" y1="320.00" x2="1565" y2="320.00" stroke="#30363d" stroke-dasharray="4 5"/>
+<text x="65" y="325.00" fill="#8b949e" font-size="15" text-anchor="end" font-family="Arial">0</text>
+<line x1="80" y1="273.00" x2="1565" y2="273.00" stroke="#30363d" stroke-dasharray="4 5"/>
+<text x="65" y="278.00" fill="#8b949e" font-size="15" text-anchor="end" font-family="Arial">10</text>
+<line x1="80" y1="226.00" x2="1565" y2="226.00" stroke="#30363d" stroke-dasharray="4 5"/>
+<text x="65" y="231.00" fill="#8b949e" font-size="15" text-anchor="end" font-family="Arial">20</text>
+<line x1="80" y1="179.00" x2="1565" y2="179.00" stroke="#30363d" stroke-dasharray="4 5"/>
+<text x="65" y="184.00" fill="#8b949e" font-size="15" text-anchor="end" font-family="Arial">30</text>
+<line x1="80" y1="132.00" x2="1565" y2="132.00" stroke="#30363d" stroke-dasharray="4 5"/>
+<text x="65" y="137.00" fill="#8b949e" font-size="15" text-anchor="end" font-family="Arial">40</text>
+<line x1="80" y1="85.00" x2="1565" y2="85.00" stroke="#30363d" stroke-dasharray="4 5"/>
+<text x="65" y="90.00" fill="#8b949e" font-size="15" text-anchor="end" font-family="Arial">50</text>
+<path d="M 80.00,320.00 L 80.00,310.60 C 88.25,310.60 113.00,310.60 129.50,310.60 C 146.00,310.60 162.50,314.52 179.00,310.60 C 195.50,306.68 212.00,285.53 228.50,287.10 C 245.00,288.67 261.50,315.30 278.00,320.00 C 294.50,324.70 311.00,318.43 327.50,315.30 C 344.00,312.17 360.50,301.20 377.00,301.20 C 393.50,301.20 410.00,320.00 426.50,315.30 C 443.00,310.60 459.50,272.22 476.00,273.00 C 492.50,273.78 509.00,312.95 525.50,320.00 C 542.00,327.05 558.50,322.35 575.00,315.30 C 591.50,308.25 608.00,280.05 624.50,277.70 C 641.00,275.35 657.50,295.72 674.00,301.20 C 690.50,306.68 707.00,307.47 723.50,310.60 C 740.00,313.73 756.50,327.05 773.00,320.00 C 789.50,312.95 806.00,269.08 822.50,268.30 C 839.00,267.52 855.50,344.28 872.00,315.30 C 888.50,286.32 905.00,101.45 921.50,94.40 C 938.00,87.35 954.50,236.97 971.00,273.00 C 987.50,309.03 1004.00,303.55 1020.50,310.60 C 1037.00,317.65 1053.50,323.13 1070.00,315.30 C 1086.50,307.47 1103.00,269.87 1119.50,263.60 C 1136.00,257.33 1152.50,269.08 1169.00,277.70 C 1185.50,286.32 1202.00,314.52 1218.50,315.30 C 1235.00,316.08 1251.50,290.23 1268.00,282.40 C 1284.50,274.57 1301.00,265.17 1317.50,268.30 C 1334.00,271.43 1350.50,294.93 1367.00,301.20 C 1383.50,307.47 1400.00,333.32 1416.50,305.90 C 1433.00,278.48 1449.50,135.92 1466.00,136.70 C 1482.50,137.48 1499.00,286.32 1515.50,310.60 C 1532.00,334.88 1556.75,287.10 1565.00,282.40 L 1565.00,320.00 Z" fill="#22d3ee" opacity="0.10"/>
+<path d="M 80.00,310.60 C 88.25,310.60 113.00,310.60 129.50,310.60 C 146.00,310.60 162.50,314.52 179.00,310.60 C 195.50,306.68 212.00,285.53 228.50,287.10 C 245.00,288.67 261.50,315.30 278.00,320.00 C 294.50,324.70 311.00,318.43 327.50,315.30 C 344.00,312.17 360.50,301.20 377.00,301.20 C 393.50,301.20 410.00,320.00 426.50,315.30 C 443.00,310.60 459.50,272.22 476.00,273.00 C 492.50,273.78 509.00,312.95 525.50,320.00 C 542.00,327.05 558.50,322.35 575.00,315.30 C 591.50,308.25 608.00,280.05 624.50,277.70 C 641.00,275.35 657.50,295.72 674.00,301.20 C 690.50,306.68 707.00,307.47 723.50,310.60 C 740.00,313.73 756.50,327.05 773.00,320.00 C 789.50,312.95 806.00,269.08 822.50,268.30 C 839.00,267.52 855.50,344.28 872.00,315.30 C 888.50,286.32 905.00,101.45 921.50,94.40 C 938.00,87.35 954.50,236.97 971.00,273.00 C 987.50,309.03 1004.00,303.55 1020.50,310.60 C 1037.00,317.65 1053.50,323.13 1070.00,315.30 C 1086.50,307.47 1103.00,269.87 1119.50,263.60 C 1136.00,257.33 1152.50,269.08 1169.00,277.70 C 1185.50,286.32 1202.00,314.52 1218.50,315.30 C 1235.00,316.08 1251.50,290.23 1268.00,282.40 C 1284.50,274.57 1301.00,265.17 1317.50,268.30 C 1334.00,271.43 1350.50,294.93 1367.00,301.20 C 1383.50,307.47 1400.00,333.32 1416.50,305.90 C 1433.00,278.48 1449.50,135.92 1466.00,136.70 C 1482.50,137.48 1499.00,286.32 1515.50,310.60 C 1532.00,334.88 1556.75,287.10 1565.00,282.40" fill="none" stroke="#22d3ee" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="80.00" cy="310.60" r="5" fill="#ffffff" stroke="#22d3ee" stroke-width="1.5"><title>Saturday, 07 November 2026: 2 contributions</title></circle>
+<circle cx="129.50" cy="310.60" r="5" fill="#ffffff" stroke="#22d3ee" stroke-width="1.5"><title>Sunday, 08 November 2026: 2 contributions</title></circle>
+<circle cx="179.00" cy="310.60" r="5" fill="#ffffff" stroke="#22d3ee" stroke-width="1.5"><title>Monday, 09 November 2026: 2 contributions</title></circle>
+<circle cx="228.50" cy="287.10" r="5" fill="#ffffff" stroke="#22d3ee" stroke-width="1.5"><title>Tuesday, 10 November 2026: 7 contributions</title></circle>
+<circle cx="278.00" cy="320.00" r="5" fill="#ffffff" stroke="#22d3ee" stroke-width="1.5"><title>Wednesday, 11 November 2026: 0 contributions</title></circle>
+<circle cx="327.50" cy="315.30" r="5" fill="#ffffff" stroke="#22d3ee" stroke-width="1.5"><title>Thursday, 12 November 2026: 1 contributions</title></circle>
+<circle cx="377.00" cy="301.20" r="5" fill="#ffffff" stroke="#22d3ee" stroke-width="1.5"><title>Friday, 13 November 2026: 4 contributions</title></circle>
+<circle cx="426.50" cy="315.30" r="5" fill="#ffffff" stroke="#22d3ee" stroke-width="1.5"><title>Saturday, 14 November 2026: 1 contributions</title></circle>
+<circle cx="476.00" cy="273.00" r="5" fill="#ffffff" stroke="#22d3ee" stroke-width="1.5"><title>Sunday, 15 November 2026: 10 contributions</title></circle>
+<circle cx="525.50" cy="320.00" r="5" fill="#ffffff" stroke="#22d3ee" stroke-width="1.5"><title>Monday, 16 November 2026: 0 contributions</title></circle>
+<circle cx="575.00" cy="315.30" r="5" fill="#ffffff" stroke="#22d3ee" stroke-width="1.5"><title>Tuesday, 17 November 2026: 1 contributions</title></circle>
+<circle cx="624.50" cy="277.70" r="5" fill="#ffffff" stroke="#22d3ee" stroke-width="1.5"><title>Wednesday, 18 November 2026: 9 contributions</title></circle>
+<circle cx="674.00" cy="301.20" r="5" fill="#ffffff" stroke="#22d3ee" stroke-width="1.5"><title>Thursday, 19 November 2026: 4 contributions</title></circle>
+<circle cx="723.50" cy="310.60" r="5" fill="#ffffff" stroke="#22d3ee" stroke-width="1.5"><title>Friday, 20 November 2026: 2 contributions</title></circle>
+<circle cx="773.00" cy="320.00" r="5" fill="#ffffff" stroke="#22d3ee" stroke-width="1.5"><title>Saturday, 21 November 2026: 0 contributions</title></circle>
+<circle cx="822.50" cy="268.30" r="5" fill="#ffffff" stroke="#22d3ee" stroke-width="1.5"><title>Sunday, 22 November 2026: 11 contributions</title></circle>
+<circle cx="872.00" cy="315.30" r="5" fill="#ffffff" stroke="#22d3ee" stroke-width="1.5"><title>Monday, 23 November 2026: 1 contributions</title></circle>
+<circle cx="921.50" cy="94.40" r="5" fill="#ffffff" stroke="#22d3ee" stroke-width="1.5"><title>Tuesday, 24 November 2026: 48 contributions</title></circle>
+<circle cx="971.00" cy="273.00" r="5" fill="#ffffff" stroke="#22d3ee" stroke-width="1.5"><title>Wednesday, 25 November 2026: 10 contributions</title></circle>
+<circle cx="1020.50" cy="310.60" r="5" fill="#ffffff" stroke="#22d3ee" stroke-width="1.5"><title>Thursday, 26 November 2026: 2 contributions</title></circle>
+<circle cx="1070.00" cy="315.30" r="5" fill="#ffffff" stroke="#22d3ee" stroke-width="1.5"><title>Friday, 27 November 2026: 1 contributions</title></circle>
+<circle cx="1119.50" cy="263.60" r="5" fill="#ffffff" stroke="#22d3ee" stroke-width="1.5"><title>Saturday, 28 November 2026: 12 contributions</title></circle>
+<circle cx="1169.00" cy="277.70" r="5" fill="#ffffff" stroke="#22d3ee" stroke-width="1.5"><title>Sunday, 29 November 2026: 9 contributions</title></circle>
+<circle cx="1218.50" cy="315.30" r="5" fill="#ffffff" stroke="#22d3ee" stroke-width="1.5"><title>Monday, 30 November 2026: 1 contributions</title></circle>
+<circle cx="1268.00" cy="282.40" r="5" fill="#ffffff" stroke="#22d3ee" stroke-width="1.5"><title>Tuesday, 01 December 2026: 8 contributions</title></circle>
+<circle cx="1317.50" cy="268.30" r="5" fill="#ffffff" stroke="#22d3ee" stroke-width="1.5"><title>Wednesday, 02 December 2026: 11 contributions</title></circle>
+<circle cx="1367.00" cy="301.20" r="5" fill="#ffffff" stroke="#22d3ee" stroke-width="1.5"><title>Thursday, 03 December 2026: 4 contributions</title></circle>
+<circle cx="1416.50" cy="305.90" r="5" fill="#ffffff" stroke="#22d3ee" stroke-width="1.5"><title>Friday, 04 December 2026: 3 contributions</title></circle>
+<circle cx="1466.00" cy="136.70" r="5" fill="#ffffff" stroke="#22d3ee" stroke-width="1.5"><title>Saturday, 05 December 2026: 39 contributions</title></circle>
+<circle cx="1515.50" cy="310.60" r="5" fill="#ffffff" stroke="#22d3ee" stroke-width="1.5"><title>Sunday, 06 December 2026: 2 contributions</title></circle>
+<circle cx="1565.00" cy="282.40" r="5" fill="#ffffff" stroke="#22d3ee" stroke-width="1.5"><title>Monday, 07 December 2026: 8 contributions</title></circle>
+<line x1="80.00" y1="320.00" x2="80.00" y2="328.00" stroke="#8b949e"/>
+<text x="80.00" y="355.00" fill="#c9d1d9" font-size="15" text-anchor="middle" font-family="Arial">07 Nov</text>
+<line x1="129.50" y1="320.00" x2="129.50" y2="328.00" stroke="#8b949e"/>
+<text x="129.50" y="355.00" fill="#c9d1d9" font-size="15" text-anchor="middle" font-family="Arial">08 Nov</text>
+<line x1="179.00" y1="320.00" x2="179.00" y2="328.00" stroke="#8b949e"/>
+<text x="179.00" y="355.00" fill="#c9d1d9" font-size="15" text-anchor="middle" font-family="Arial">09 Nov</text>
+<line x1="228.50" y1="320.00" x2="228.50" y2="328.00" stroke="#8b949e"/>
+<text x="228.50" y="355.00" fill="#c9d1d9" font-size="15" text-anchor="middle" font-family="Arial">10 Nov</text>
+<line x1="278.00" y1="320.00" x2="278.00" y2="328.00" stroke="#8b949e"/>
+<text x="278.00" y="355.00" fill="#c9d1d9" font-size="15" text-anchor="middle" font-family="Arial">11 Nov</text>
+<line x1="327.50" y1="320.00" x2="327.50" y2="328.00" stroke="#8b949e"/>
+<text x="327.50" y="355.00" fill="#c9d1d9" font-size="15" text-anchor="middle" font-family="Arial">12 Nov</text>
+<line x1="377.00" y1="320.00" x2="377.00" y2="328.00" stroke="#8b949e"/>
+<text x="377.00" y="355.00" fill="#c9d1d9" font-size="15" text-anchor="middle" font-family="Arial">13 Nov</text>
+<line x1="426.50" y1="320.00" x2="426.50" y2="328.00" stroke="#8b949e"/>
+<text x="426.50" y="355.00" fill="#c9d1d9" font-size="15" text-anchor="middle" font-family="Arial">14 Nov</text>
+<line x1="476.00" y1="320.00" x2="476.00" y2="328.00" stroke="#8b949e"/>
+<text x="476.00" y="355.00" fill="#c9d1d9" font-size="15" text-anchor="middle" font-family="Arial">15 Nov</text>
+<line x1="525.50" y1="320.00" x2="525.50" y2="328.00" stroke="#8b949e"/>
+<text x="525.50" y="355.00" fill="#c9d1d9" font-size="15" text-anchor="middle" font-family="Arial">16 Nov</text>
+<line x1="575.00" y1="320.00" x2="575.00" y2="328.00" stroke="#8b949e"/>
+<text x="575.00" y="355.00" fill="#c9d1d9" font-size="15" text-anchor="middle" font-family="Arial">17 Nov</text>
+<line x1="624.50" y1="320.00" x2="624.50" y2="328.00" stroke="#8b949e"/>
+<text x="624.50" y="355.00" fill="#c9d1d9" font-size="15" text-anchor="middle" font-family="Arial">18 Nov</text>
+<line x1="674.00" y1="320.00" x2="674.00" y2="328.00" stroke="#8b949e"/>
+<text x="674.00" y="355.00" fill="#c9d1d9" font-size="15" text-anchor="middle" font-family="Arial">19 Nov</text>
+<line x1="723.50" y1="320.00" x2="723.50" y2="328.00" stroke="#8b949e"/>
+<text x="723.50" y="355.00" fill="#c9d1d9" font-size="15" text-anchor="middle" font-family="Arial">20 Nov</text>
+<line x1="773.00" y1="320.00" x2="773.00" y2="328.00" stroke="#8b949e"/>
+<text x="773.00" y="355.00" fill="#c9d1d9" font-size="15" text-anchor="middle" font-family="Arial">21 Nov</text>
+<line x1="822.50" y1="320.00" x2="822.50" y2="328.00" stroke="#8b949e"/>
+<text x="822.50" y="355.00" fill="#c9d1d9" font-size="15" text-anchor="middle" font-family="Arial">22 Nov</text>
+<line x1="872.00" y1="320.00" x2="872.00" y2="328.00" stroke="#8b949e"/>
+<text x="872.00" y="355.00" fill="#c9d1d9" font-size="15" text-anchor="middle" font-family="Arial">23 Nov</text>
+<line x1="921.50" y1="320.00" x2="921.50" y2="328.00" stroke="#8b949e"/>
+<text x="921.50" y="355.00" fill="#c9d1d9" font-size="15" text-anchor="middle" font-family="Arial">24 Nov</text>
+<line x1="971.00" y1="320.00" x2="971.00" y2="328.00" stroke="#8b949e"/>
+<text x="971.00" y="355.00" fill="#c9d1d9" font-size="15" text-anchor="middle" font-family="Arial">25 Nov</text>
+<line x1="1020.50" y1="320.00" x2="1020.50" y2="328.00" stroke="#8b949e"/>
+<text x="1020.50" y="355.00" fill="#c9d1d9" font-size="15" text-anchor="middle" font-family="Arial">26 Nov</text>
+<line x1="1070.00" y1="320.00" x2="1070.00" y2="328.00" stroke="#8b949e"/>
+<text x="1070.00" y="355.00" fill="#c9d1d9" font-size="15" text-anchor="middle" font-family="Arial">27 Nov</text>
+<line x1="1119.50" y1="320.00" x2="1119.50" y2="328.00" stroke="#8b949e"/>
+<text x="1119.50" y="355.00" fill="#c9d1d9" font-size="15" text-anchor="middle" font-family="Arial">28 Nov</text>
+<line x1="1169.00" y1="320.00" x2="1169.00" y2="328.00" stroke="#8b949e"/>
+<text x="1169.00" y="355.00" fill="#c9d1d9" font-size="15" text-anchor="middle" font-family="Arial">29 Nov</text>
+<line x1="1218.50" y1="320.00" x2="1218.50" y2="328.00" stroke="#8b949e"/>
+<text x="1218.50" y="355.00" fill="#c9d1d9" font-size="15" text-anchor="middle" font-family="Arial">30 Nov</text>
+<line x1="1268.00" y1="320.00" x2="1268.00" y2="328.00" stroke="#8b949e"/>
+<text x="1268.00" y="355.00" fill="#c9d1d9" font-size="15" text-anchor="middle" font-family="Arial">01 Dec</text>
+<line x1="1317.50" y1="320.00" x2="1317.50" y2="328.00" stroke="#8b949e"/>
+<text x="1317.50" y="355.00" fill="#c9d1d9" font-size="15" text-anchor="middle" font-family="Arial">02 Dec</text>
+<line x1="1367.00" y1="320.00" x2="1367.00" y2="328.00" stroke="#8b949e"/>
+<text x="1367.00" y="355.00" fill="#c9d1d9" font-size="15" text-anchor="middle" font-family="Arial">03 Dec</text>
+<line x1="1416.50" y1="320.00" x2="1416.50" y2="328.00" stroke="#8b949e"/>
+<text x="1416.50" y="355.00" fill="#c9d1d9" font-size="15" text-anchor="middle" font-family="Arial">04 Dec</text>
+<line x1="1466.00" y1="320.00" x2="1466.00" y2="328.00" stroke="#8b949e"/>
+<text x="1466.00" y="355.00" fill="#c9d1d9" font-size="15" text-anchor="middle" font-family="Arial">05 Dec</text>
+<line x1="1515.50" y1="320.00" x2="1515.50" y2="328.00" stroke="#8b949e"/>
+<text x="1515.50" y="355.00" fill="#c9d1d9" font-size="15" text-anchor="middle" font-family="Arial">06 Dec</text>
+<line x1="1565.00" y1="320.00" x2="1565.00" y2="328.00" stroke="#8b949e"/>
+<text x="1565.00" y="355.00" fill="#c9d1d9" font-size="15" text-anchor="middle" font-family="Arial">07 Dec</text>
+<text x="800.0" y="415" fill="#8b949e" font-size="16" text-anchor="middle" font-family="Arial">Date</text>
+<text transform="translate(25,202.5) rotate(-90)" fill="#8b949e" font-size="16" text-anchor="middle" font-family="Arial">Contributions</text>
 </svg>
