@@ -71,7 +71,7 @@ for week in calendar["weeks"]:
 dates = [
     start_date + timedelta(days=i)
     for i in range(365)
-] + [today]
+]
 
 values = [
     contributions.get(d.isoformat(), 0)
