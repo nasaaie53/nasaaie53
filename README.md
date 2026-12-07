@@ -111,7 +111,9 @@
 💻 Website     : [E-Portfolio](https://nasaaie53.github.io/)<br>
 
 <!-- GitHub Contribution Activity Graph -->
-<!-- GitHub Contribution Graph -->
+
+## 📈 My GitHub Contribution Graph
+
 <p align="center">
   <img
     src="https://raw.githubusercontent.com/nasaaie53/nasaaie53/main/activity-graph.svg"
@@ -119,6 +121,7 @@
     width="100%"
   />
 </p>
+
 
 
 
