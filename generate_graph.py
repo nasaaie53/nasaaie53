@@ -79,12 +79,13 @@ values = [
 ]
 
 # SVG dimensions
-WIDTH = 1000
-HEIGHT = 300
-LEFT = 55
-RIGHT = 25
-TOP = 35
-BOTTOM = 55
+WIDTH = 1200
+HEIGHT = 340
+LEFT = 60
+RIGHT = 35
+TOP = 40
+BOTTOM = 75
+
 
 PLOT_WIDTH = WIDTH - LEFT - RIGHT
 PLOT_HEIGHT = HEIGHT - TOP - BOTTOM
@@ -151,35 +152,44 @@ svg.append(
     'stroke-linejoin="round" stroke-linecap="round"/>'
 )
 
-# Data points
+
+# Daily data points with date tooltips
 for i, (x, y) in enumerate(points):
+    date_label = dates[i].strftime("%d %B %Y")
+    count = values[i]
+
+    # Invisible hover area for every day
+    svg.append(
+        f'<circle cx="{x:.2f}" cy="{y:.2f}" r="5" '
+        'fill="transparent">'
+        f'<title>{date_label}: {count} contributions</title>'
+        '</circle>'
+    )
+
+    # Visible markers every 7 days
     if i % 7 == 0 or i == len(points) - 1:
         svg.append(
             f'<circle cx="{x:.2f}" cy="{y:.2f}" r="2.5" '
-            'fill="#ffffff"/>'
+            'fill="#ffffff">'
+            f'<title>{date_label}: {count} contributions</title>'
+            '</circle>'
         )
 
-# Month labels
-seen_months = set()
-
+# X-axis date labels every 14 days
 for i, current_date in enumerate(dates):
-    month_key = (current_date.year, current_date.month)
-
-    if month_key not in seen_months:
-        seen_months.add(month_key)
+    if i % 14 == 0 or i == len(dates) - 1:
         x = x_position(i)
 
         svg.append(
-            f'<text x="{x:.2f}" y="{HEIGHT-20}" '
-            'fill="#8b949e" font-size="11" '
-            'font-family="Arial">'
-            f'{current_date.strftime("%b %Y")}</text>'
+            f'<line x1="{x:.2f}" y1="{HEIGHT-BOTTOM}" '
+            f'x2="{x:.2f}" y2="{HEIGHT-BOTTOM+6}" '
+            'stroke="#8b949e"/>'
         )
 
-svg.append('</svg>')
+        svg.append(
+            f'<text x="{x:.2f}" y="{HEIGHT-22}" '
+            'fill="#8b949e" font-size="10" '
+            'text-anchor="middle" font-family="Arial">'
+            f'{current_date.strftime("%d %b")}</text>'
+        )
 
-with open("activity-graph.svg", "w", encoding="utf-8") as file:
-    file.write("\n".join(svg))
-
-print("Graph generated successfully!")
-print(f"Total contributions: {calendar['totalContributions']}")
