@@ -13,8 +13,9 @@ start_date = today - timedelta(days=30)
 
 # GitHub GraphQL query
 query = """
-query($username: String!, $from: DateTime!, $to: DateTime!) {
-  user(login: $username) {
+query($from: DateTime!, $to: DateTime!) {
+  viewer {
+    login
     contributionsCollection(from: $from, to: $to) {
       contributionCalendar {
         totalContributions
@@ -25,13 +26,13 @@ query($username: String!, $from: DateTime!, $to: DateTime!) {
           }
         }
       }
+      hasAnyRestrictedContributions
     }
   }
 }
 """
 
 variables = {
-    "username": USERNAME,
     "from": datetime.combine(
         start_date, time.min, tzinfo=timezone.utc
     ).isoformat(),
@@ -61,10 +62,22 @@ with urllib.request.urlopen(request) as response:
 if "errors" in result:
     raise RuntimeError(json.dumps(result["errors"], indent=2))
 
-calendar = (
-    result["data"]["user"]["contributionsCollection"]
-    ["contributionCalendar"]
+viewer = result["data"]["viewer"]
+
+if viewer["login"].lower() != USERNAME.lower():
+    raise RuntimeError(
+        f"Wrong GitHub account: {viewer['login']}"
+    )
+
+collection = viewer["contributionsCollection"]
+calendar = collection["contributionCalendar"]
+
+print("Authenticated account:", viewer["login"])
+print(
+    "Has restricted contributions:",
+    collection["hasAnyRestrictedContributions"]
 )
+
 
 # Extract daily contribution counts
 contributions = {}
