@@ -111,15 +111,11 @@
 💻 Website     : [E-Portfolio](https://nasaaie53.github.io/)<br>
 
 <!-- GitHub Contribution Activity Graph -->
-<p align="center">
-  <a href="https://github.com/nasaaie53">
-    <img
-      src="https://fabianocouto-activity-graph.vercel.app/graph/?username=nasaaie53&theme=material&radius=10"
-      alt="My GitHub Contribution Graph"
-      width="800"
-    />
-  </a>
-</p>
+<img
+  src="https://raw.githubusercontent.com/nasaaie53/nasaaie53/main/activity-graph.svg"
+  alt="My GitHub Contribution Graph"
+  width="100%"
+/>
 
 
 
