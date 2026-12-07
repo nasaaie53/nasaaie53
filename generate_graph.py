@@ -193,3 +193,15 @@ for i, current_date in enumerate(dates):
             f'{current_date.strftime("%d %b")}</text>'
         )
 
+
+# Close SVG document
+svg.append('</svg>')
+
+# Save generated SVG file
+with open("activity-graph.svg", "w", encoding="utf-8") as file:
+    file.write("\n".join(svg))
+
+print("Graph generated successfully!")
+print(f"Total contributions: {calendar['totalContributions']}")
+
+
