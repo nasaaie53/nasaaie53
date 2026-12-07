@@ -7,9 +7,11 @@ from datetime import date, datetime, timedelta, time, timezone
 USERNAME = "nasaaie53"
 TOKEN = os.environ["GH_USER_TOKEN"]
 
-today = date.today()
-start_date = today - timedelta(days=364)
+# Display the latest 31 days
+today = datetime.now(timezone.utc).date()
+start_date = today - timedelta(days=30)
 
+# GitHub GraphQL query
 query = """
 query($username: String!, $from: DateTime!, $to: DateTime!) {
   user(login: $username) {
@@ -59,18 +61,22 @@ with urllib.request.urlopen(request) as response:
 if "errors" in result:
     raise RuntimeError(json.dumps(result["errors"], indent=2))
 
-calendar = result["data"]["user"]["contributionsCollection"]["contributionCalendar"]
+calendar = (
+    result["data"]["user"]["contributionsCollection"]
+    ["contributionCalendar"]
+)
 
+# Extract daily contribution counts
 contributions = {}
 
 for week in calendar["weeks"]:
     for day in week["contributionDays"]:
         contributions[day["date"]] = day["contributionCount"]
 
-# Create daily values
+# Exactly 31 days, including today
 dates = [
     start_date + timedelta(days=i)
-    for i in range(365)
+    for i in range(31)
 ]
 
 values = [
@@ -78,14 +84,14 @@ values = [
     for d in dates
 ]
 
-# SVG dimensions
-WIDTH = 1200
-HEIGHT = 340
-LEFT = 60
-RIGHT = 35
-TOP = 40
-BOTTOM = 75
+# Graph dimensions
+WIDTH = 1600
+HEIGHT = 430
 
+LEFT = 80
+RIGHT = 35
+TOP = 85
+BOTTOM = 110
 
 PLOT_WIDTH = WIDTH - LEFT - RIGHT
 PLOT_HEIGHT = HEIGHT - TOP - BOTTOM
@@ -94,37 +100,84 @@ max_value = max(values + [1])
 y_max = max(5, ((max_value + 4) // 5) * 5)
 
 def x_position(index):
-    return LEFT + (index / (len(values) - 1)) * PLOT_WIDTH
+    return LEFT + (
+        index / (len(values) - 1)
+    ) * PLOT_WIDTH
 
 def y_position(value):
-    return TOP + PLOT_HEIGHT - (value / y_max) * PLOT_HEIGHT
+    return (
+        TOP + PLOT_HEIGHT
+        - (value / y_max) * PLOT_HEIGHT
+    )
 
 points = [
     (x_position(i), y_position(value))
     for i, value in enumerate(values)
 ]
 
-line_points = " ".join(
-    f"{x:.2f},{y:.2f}" for x, y in points
+# Create smooth curve using Bezier control points
+curve_commands = []
+
+for i in range(len(points) - 1):
+    p0 = points[i - 1] if i > 0 else points[i]
+    p1 = points[i]
+    p2 = points[i + 1]
+
+    p3 = (
+        points[i + 2]
+        if i + 2 < len(points)
+        else points[i + 1]
+    )
+
+    cp1x = p1[0] + (p2[0] - p0[0]) / 6
+    cp1y = p1[1] + (p2[1] - p0[1]) / 6
+
+    cp2x = p2[0] - (p3[0] - p1[0]) / 6
+    cp2y = p2[1] - (p3[1] - p1[1]) / 6
+
+    curve_commands.append(
+        f"C {cp1x:.2f},{cp1y:.2f} "
+        f"{cp2x:.2f},{cp2y:.2f} "
+        f"{p2[0]:.2f},{p2[1]:.2f}"
+    )
+
+line_path = (
+    f"M {points[0][0]:.2f},{points[0][1]:.2f} "
+    + " ".join(curve_commands)
 )
 
-area_points = (
-    f"{LEFT},{TOP + PLOT_HEIGHT} "
-    + line_points
-    + f" {LEFT + PLOT_WIDTH},{TOP + PLOT_HEIGHT}"
+baseline = TOP + PLOT_HEIGHT
+
+area_path = (
+    f"M {points[0][0]:.2f},{baseline:.2f} "
+    f"L {points[0][0]:.2f},{points[0][1]:.2f} "
+    + " ".join(curve_commands)
+    + f" L {points[-1][0]:.2f},{baseline:.2f} Z"
 )
 
+# Start SVG
 svg = [
     f'<svg xmlns="http://www.w3.org/2000/svg" '
-    f'viewBox="0 0 {WIDTH} {HEIGHT}" width="100%">',
+    f'viewBox="0 0 {WIDTH} {HEIGHT}" '
+    f'width="{WIDTH}" height="{HEIGHT}">',
+
     '<rect width="100%" height="100%" fill="#0d1117"/>',
-    '<text x="55" y="23" fill="#ffffff" font-size="16" '
-    'font-family="Arial" font-weight="bold">'
-    'My GitHub Contribution Graph</text>'
+
+    '<text x="80" y="38" fill="#ffffff" '
+    'font-size="25" font-weight="bold" '
+    'font-family="Arial">'
+    'My GitHub Contribution Graph'
+    '</text>',
+
+    '<text x="80" y="62" fill="#8b949e" '
+    'font-size="14" font-family="Arial">'
+    'Daily contributions · Last 31 days'
+    '</text>'
 ]
 
-# Horizontal grid lines and Y-axis labels
-for value in range(0, y_max + 1, max(1, y_max // 4)):
+# Y-axis grid and labels
+for i in range(6):
+    value = round(y_max * i / 5)
     y = y_position(value)
 
     svg.append(
@@ -134,74 +187,84 @@ for value in range(0, y_max + 1, max(1, y_max // 4)):
     )
 
     svg.append(
-        f'<text x="{LEFT-12}" y="{y+4:.2f}" '
-        'fill="#8b949e" font-size="11" '
+        f'<text x="{LEFT-15}" y="{y+5:.2f}" '
+        'fill="#8b949e" font-size="15" '
         'text-anchor="end" font-family="Arial">'
         f'{value}</text>'
     )
 
-# Area under the graph
+# Contributions area
 svg.append(
-    f'<polygon points="{area_points}" fill="#22d3ee" opacity="0.12"/>'
+    f'<path d="{area_path}" '
+    'fill="#22d3ee" opacity="0.10"/>'
 )
 
-# Contribution line
+# Smooth contribution line
 svg.append(
-    f'<polyline points="{line_points}" fill="none" '
-    'stroke="#22d3ee" stroke-width="2.5" '
-    'stroke-linejoin="round" stroke-linecap="round"/>'
+    f'<path d="{line_path}" '
+    'fill="none" stroke="#22d3ee" '
+    'stroke-width="4" stroke-linecap="round" '
+    'stroke-linejoin="round"/>'
 )
 
-
-# Daily data points with date tooltips
+# Every day gets a visible point and exact-date tooltip
 for i, (x, y) in enumerate(points):
-    date_label = dates[i].strftime("%d %B %Y")
+    current_date = dates[i]
     count = values[i]
 
-    # Invisible hover area for every day
+    exact_date = current_date.strftime(
+        "%A, %d %B %Y"
+    )
+
     svg.append(
-        f'<circle cx="{x:.2f}" cy="{y:.2f}" r="5" '
-        'fill="transparent">'
-        f'<title>{date_label}: {count} contributions</title>'
+        f'<circle cx="{x:.2f}" cy="{y:.2f}" '
+        'r="5" fill="#ffffff" '
+        'stroke="#22d3ee" stroke-width="1.5">'
+        f'<title>{exact_date}: {count} contributions</title>'
         '</circle>'
     )
 
-    # Visible markers every 7 days
-    if i % 7 == 0 or i == len(points) - 1:
-        svg.append(
-            f'<circle cx="{x:.2f}" cy="{y:.2f}" r="2.5" '
-            'fill="#ffffff">'
-            f'<title>{date_label}: {count} contributions</title>'
-            '</circle>'
-        )
-
-# X-axis date labels every 14 days
+# X-axis: display EVERY date
 for i, current_date in enumerate(dates):
-    if i % 14 == 0 or i == len(dates) - 1:
-        x = x_position(i)
+    x = x_position(i)
 
-        svg.append(
-            f'<line x1="{x:.2f}" y1="{HEIGHT-BOTTOM}" '
-            f'x2="{x:.2f}" y2="{HEIGHT-BOTTOM+6}" '
-            'stroke="#8b949e"/>'
-        )
+    svg.append(
+        f'<line x1="{x:.2f}" y1="{baseline:.2f}" '
+        f'x2="{x:.2f}" y2="{baseline+8:.2f}" '
+        'stroke="#8b949e"/>'
+    )
 
-        svg.append(
-            f'<text x="{x:.2f}" y="{HEIGHT-22}" '
-            'fill="#8b949e" font-size="10" '
-            'text-anchor="middle" font-family="Arial">'
-            f'{current_date.strftime("%d %b")}</text>'
-        )
+    date_label = current_date.strftime("%d %b")
 
+    svg.append(
+        f'<text x="{x:.2f}" y="{baseline+35:.2f}" '
+        'fill="#c9d1d9" font-size="15" '
+        'text-anchor="middle" font-family="Arial">'
+        f'{date_label}</text>'
+    )
 
-# Close SVG document
+# Axis titles
+svg.append(
+    f'<text x="{WIDTH/2}" y="{HEIGHT-15}" '
+    'fill="#8b949e" font-size="16" '
+    'text-anchor="middle" font-family="Arial">'
+    'Date</text>'
+)
+
+svg.append(
+    f'<text transform="translate(25,{TOP+PLOT_HEIGHT/2}) rotate(-90)" '
+    'fill="#8b949e" font-size="16" '
+    'text-anchor="middle" font-family="Arial">'
+    'Contributions</text>'
+)
+
+# Close SVG
 svg.append('</svg>')
 
-# Save generated SVG file
+# Save graph
 with open("activity-graph.svg", "w", encoding="utf-8") as file:
     file.write("\n".join(svg))
 
-print("Graph generated successfully!")
-print(f"Total contributions: {calendar['totalContributions']}")
-
-
+print("Contribution graph generated successfully!")
+print(f"Period: {start_date} to {today}")
+print(f"Total contributions: {sum(values)}")
