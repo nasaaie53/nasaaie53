@@ -113,14 +113,13 @@
 <!-- GitHub Contribution Activity Graph -->
 <!-- GitHub Contribution Graph -->
 <p align="center">
-  <a href="https://github.com/nasaaie53">
-    <img
-      src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=nasaaie53&theme=react-dark&hide_border=true&area=true&custom_title=My%20GitHub%20Contribution%20Graph"
-      alt="GitHub Contribution Graph"
-      width="100%"
-    />
-  </a>
+  <img
+    src="https://raw.githubusercontent.com/nasaaie53/nasaaie53/main/activity-graph.svg"
+    alt="My GitHub Contribution Graph"
+    width="100%"
+  />
 </p>
+
 
 
 
